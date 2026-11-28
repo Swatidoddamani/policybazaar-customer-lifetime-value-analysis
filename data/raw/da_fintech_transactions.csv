@@ -1,0 +1,801 @@
+txn_id,user_id,date,txn_type,category,amount_inr,merchant,city,status,is_weekend,is_fraud
+FTX-00001,USR-04349,2023-06-15,NEFT,Entertainment,24086.68,Netflix,Pune,Pending,1,0
+FTX-00002,USR-01537,2024-02-16,Wallet,Food,31089.17,Amazon,Hyderabad,Success,1,0
+FTX-00003,USR-04640,2024-07-27,UPI,Healthcare,41471.69,Airtel,Delhi,Success,0,0
+FTX-00004,USR-01153,2023-09-05,EMI,EMI,19943.51,Zepto,Chennai,Pending,0,0
+FTX-00005,USR-00474,2023-05-12,RTGS,EMI,8209.75,PhonePe,Pune,Success,0,0
+FTX-00006,USR-04204,2023-05-02,Card,Entertainment,10952.56,Netflix,Pune,Pending,0,0
+FTX-00007,USR-00749,2023-06-26,UPI,Salary Credit,18928.2,Swiggy,Chennai,Success,1,0
+FTX-00008,USR-03158,2024-11-27,RTGS,Healthcare,31182.63,Swiggy,Pune,Failed,0,0
+FTX-00009,USR-02212,2024-05-25,UPI,Salary Credit,24739.35,Airtel,Delhi,Success,0,0
+FTX-00010,USR-01893,2024-08-07,EMI,Bills,39270.74,Amazon,Pune,Pending,0,0
+FTX-00011,USR-02894,2024-03-27,RTGS,Bills,14657.43,Paytm,Bengaluru,Failed,0,0
+FTX-00012,USR-03785,2024-12-23,NEFT,EMI,20578.39,Amazon,Delhi,Success,1,0
+FTX-00013,USR-03135,2023-10-03,NEFT,EMI,27615.62,Airtel,Mumbai,Success,0,0
+FTX-00014,USR-02939,2023-11-13,UPI,Investment,25804.79,Netflix,Hyderabad,Pending,0,1
+FTX-00015,USR-01024,2023-09-11,EMI,Bills,19431.57,Netflix,Mumbai,Success,1,1
+FTX-00016,USR-02594,2024-01-06,UPI,Education,17473.07,Zepto,Pune,Success,0,0
+FTX-00017,USR-01525,2024-10-13,NEFT,Healthcare,45430.34,IRCTC,Delhi,Success,0,0
+FTX-00018,USR-02236,2024-03-30,Wallet,Salary Credit,46761.58,Zepto,Bengaluru,Success,1,0
+FTX-00019,USR-00572,2023-02-12,IMPS,Education,21367.0,Swiggy,Bengaluru,Pending,1,0
+FTX-00020,USR-04014,2024-10-05,EMI,Investment,23835.9,Swiggy,Chennai,Success,0,0
+FTX-00021,USR-01951,2023-05-28,NEFT,Bills,33451.74,Swiggy,Mumbai,Failed,0,0
+FTX-00022,USR-04695,2024-05-29,UPI,Education,9819.33,LIC,Pune,Pending,1,0
+FTX-00023,USR-03660,2024-07-10,RTGS,EMI,301.89,IRCTC,Delhi,Pending,0,0
+FTX-00024,USR-04093,2023-04-04,IMPS,Salary Credit,49851.01,Paytm,Mumbai,Success,1,0
+FTX-00025,USR-03384,2023-02-01,Wallet,EMI,24106.88,Amazon,Chennai,Success,1,0
+FTX-00026,USR-01582,2024-10-08,IMPS,Bills,37133.38,Airtel,Bengaluru,Success,1,0
+FTX-00027,USR-00545,2023-06-01,IMPS,Salary Credit,27358.33,HDFC Bank,Pune,Success,1,0
+FTX-00028,USR-01120,2023-02-03,EMI,Shopping,44651.69,LIC,Pune,Success,1,0
+FTX-00029,USR-02018,2023-03-12,Wallet,Investment,17139.1,Swiggy,Mumbai,Pending,1,0
+FTX-00030,USR-00627,2024-01-12,UPI,Investment,42449.5,Paytm,Delhi,Failed,0,0
+FTX-00031,USR-01885,2023-12-24,NEFT,Shopping,47882.83,Airtel,Mumbai,Success,0,0
+FTX-00032,USR-03967,2024-04-21,NEFT,EMI,20887.38,PhonePe,Mumbai,Failed,0,0
+FTX-00033,USR-02199,2024-04-15,NEFT,Healthcare,43455.25,Swiggy,Delhi,Success,1,0
+FTX-00034,USR-01732,2023-03-14,Card,EMI,30874.39,PhonePe,Delhi,Failed,0,0
+FTX-00035,USR-04153,2024-05-25,EMI,Bills,17075.37,Swiggy,Bengaluru,Success,0,0
+FTX-00036,USR-04903,2023-03-14,RTGS,Shopping,10779.9,Amazon,Mumbai,Success,1,0
+FTX-00037,USR-03926,2023-02-07,UPI,Education,6002.43,Paytm,Pune,Failed,1,0
+FTX-00038,USR-03121,2023-09-04,NEFT,Travel,20150.45,HDFC Bank,Hyderabad,Pending,0,0
+FTX-00039,USR-01575,2023-03-21,UPI,Investment,746.1,Amazon,Hyderabad,Failed,0,0
+FTX-00040,USR-01536,2024-04-11,NEFT,Travel,19711.31,Amazon,Bengaluru,Success,0,0
+FTX-00041,USR-02027,2023-07-11,Wallet,Entertainment,368.9,PhonePe,Bengaluru,Success,1,0
+FTX-00042,USR-03476,2024-05-06,NEFT,Entertainment,36221.9,IRCTC,Pune,Failed,1,0
+FTX-00043,USR-00735,2024-07-07,EMI,Entertainment,323.95,IRCTC,Delhi,Failed,1,0
+FTX-00044,USR-00146,2024-12-03,IMPS,Healthcare,12223.3,PhonePe,Pune,Failed,0,0
+FTX-00045,USR-03443,2024-09-19,Card,Shopping,34316.73,Swiggy,Hyderabad,Failed,0,0
+FTX-00046,USR-01550,2023-12-06,EMI,Food,33932.24,Zepto,Mumbai,Success,0,0
+FTX-00047,USR-03848,2023-04-29,RTGS,Travel,5897.36,Airtel,Mumbai,Success,0,0
+FTX-00048,USR-03047,2023-03-19,Card,Investment,25894.85,Zepto,Chennai,Success,0,0
+FTX-00049,USR-00509,2023-01-11,Wallet,Food,36220.71,PhonePe,Pune,Success,0,0
+FTX-00050,USR-02951,2024-06-10,UPI,EMI,1031.46,Swiggy,Hyderabad,Success,0,0
+FTX-00051,USR-04955,2023-01-22,Wallet,Healthcare,4916.44,Paytm,Mumbai,Success,1,0
+FTX-00052,USR-01431,2023-01-23,UPI,Shopping,490.71,IRCTC,Bengaluru,Success,0,0
+FTX-00053,USR-02488,2024-04-15,UPI,Education,3865.64,Netflix,Chennai,Success,0,0
+FTX-00054,USR-04295,2024-11-09,NEFT,Education,47533.15,Netflix,Pune,Failed,1,0
+FTX-00055,USR-04071,2024-01-31,UPI,Bills,7087.97,PhonePe,Mumbai,Success,1,0
+FTX-00056,USR-03350,2024-12-15,IMPS,EMI,11527.53,HDFC Bank,Bengaluru,Success,0,0
+FTX-00057,USR-04959,2024-05-15,UPI,Healthcare,29861.61,HDFC Bank,Mumbai,Success,1,0
+FTX-00058,USR-02093,2024-08-09,RTGS,Travel,19802.23,IRCTC,Mumbai,Failed,1,0
+FTX-00059,USR-03224,2024-01-13,UPI,Entertainment,41470.85,Paytm,Bengaluru,Success,0,0
+FTX-00060,USR-00188,2024-07-09,EMI,EMI,9735.25,Airtel,Bengaluru,Pending,0,0
+FTX-00061,USR-01003,2023-05-05,Card,Healthcare,6479.08,IRCTC,Chennai,Success,0,0
+FTX-00062,USR-00260,2023-11-08,NEFT,Salary Credit,31949.29,Airtel,Bengaluru,Success,1,0
+FTX-00063,USR-00207,2024-10-30,EMI,Investment,37267.36,Netflix,Bengaluru,Success,0,0
+FTX-00064,USR-00910,2024-05-15,Card,Entertainment,38969.84,HDFC Bank,Chennai,Pending,0,0
+FTX-00065,USR-03602,2023-01-24,Card,Education,27728.52,PhonePe,Hyderabad,Pending,0,0
+FTX-00066,USR-01124,2023-05-10,RTGS,Healthcare,35933.65,LIC,Hyderabad,Failed,1,0
+FTX-00067,USR-03983,2024-02-21,UPI,Investment,36996.37,IRCTC,Chennai,Success,1,0
+FTX-00068,USR-01604,2023-10-11,EMI,Education,16283.01,Swiggy,Mumbai,Success,1,0
+FTX-00069,USR-04058,2024-04-03,Card,Entertainment,7210.32,Airtel,Bengaluru,Success,0,0
+FTX-00070,USR-03131,2023-03-09,Wallet,Salary Credit,20589.93,Airtel,Mumbai,Pending,0,0
+FTX-00071,USR-00279,2024-01-03,Wallet,Bills,2624.94,PhonePe,Pune,Failed,1,0
+FTX-00072,USR-04840,2024-06-18,Wallet,Salary Credit,2859.95,Airtel,Hyderabad,Failed,1,0
+FTX-00073,USR-04682,2023-05-10,Wallet,Education,3332.98,Paytm,Bengaluru,Success,0,0
+FTX-00074,USR-01090,2023-01-21,RTGS,EMI,23639.53,Airtel,Mumbai,Success,0,0
+FTX-00075,USR-04232,2024-12-02,RTGS,Shopping,42149.95,Airtel,Delhi,Success,0,0
+FTX-00076,USR-00389,2023-05-15,EMI,Entertainment,31848.83,LIC,Bengaluru,Success,0,0
+FTX-00077,USR-01836,2024-04-02,IMPS,Education,18316.13,HDFC Bank,Mumbai,Pending,0,0
+FTX-00078,USR-02791,2024-06-12,Wallet,Healthcare,35685.48,Swiggy,Hyderabad,Success,1,0
+FTX-00079,USR-04485,2023-06-10,NEFT,Entertainment,4369.59,HDFC Bank,Delhi,Success,1,0
+FTX-00080,USR-00487,2024-07-20,EMI,Healthcare,42643.27,Amazon,Delhi,Pending,0,0
+FTX-00081,USR-04508,2023-11-30,Card,Bills,7685.44,PhonePe,Mumbai,Failed,0,0
+FTX-00082,USR-00357,2024-10-12,Wallet,Shopping,39948.1,IRCTC,Pune,Success,1,0
+FTX-00083,USR-01993,2023-12-24,UPI,Entertainment,6628.43,Airtel,Pune,Success,1,0
+FTX-00084,USR-01261,2023-06-24,IMPS,Food,26293.13,IRCTC,Mumbai,Success,0,0
+FTX-00085,USR-00311,2024-02-27,IMPS,Travel,10202.05,LIC,Bengaluru,Pending,0,0
+FTX-00086,USR-00938,2023-06-13,NEFT,Healthcare,16408.97,Airtel,Mumbai,Pending,1,0
+FTX-00087,USR-04386,2024-04-26,IMPS,Shopping,37068.76,Zepto,Chennai,Success,0,0
+FTX-00088,USR-01911,2024-01-07,RTGS,Education,5091.42,Amazon,Bengaluru,Failed,1,0
+FTX-00089,USR-04016,2023-04-24,Card,Bills,20089.86,PhonePe,Hyderabad,Success,0,0
+FTX-00090,USR-04835,2024-02-03,UPI,EMI,29946.24,PhonePe,Bengaluru,Success,0,0
+FTX-00091,USR-03417,2023-08-18,EMI,Entertainment,30669.56,LIC,Bengaluru,Success,0,0
+FTX-00092,USR-03693,2024-09-25,NEFT,Healthcare,9770.34,LIC,Mumbai,Success,1,0
+FTX-00093,USR-02175,2023-07-13,NEFT,Investment,17170.38,Airtel,Mumbai,Failed,1,0
+FTX-00094,USR-02488,2024-04-08,NEFT,Education,7021.02,Amazon,Chennai,Success,1,0
+FTX-00095,USR-01512,2024-06-17,Wallet,Bills,13949.46,Paytm,Hyderabad,Failed,1,0
+FTX-00096,USR-03712,2023-12-09,EMI,EMI,43457.88,Airtel,Chennai,Success,0,0
+FTX-00097,USR-00343,2023-05-27,Wallet,Healthcare,33230.03,Paytm,Mumbai,Failed,0,0
+FTX-00098,USR-01853,2023-08-02,Card,Salary Credit,44652.73,IRCTC,Pune,Success,0,0
+FTX-00099,USR-04833,2024-02-14,Wallet,Education,38486.34,Paytm,Chennai,Success,0,0
+FTX-00100,USR-00266,2023-07-05,IMPS,EMI,19766.98,Amazon,Bengaluru,Failed,0,0
+FTX-00101,USR-04687,2024-03-03,RTGS,Education,47395.89,Swiggy,Bengaluru,Pending,0,0
+FTX-00102,USR-04392,2023-09-22,UPI,Salary Credit,2696.86,Amazon,Delhi,Pending,1,0
+FTX-00103,USR-00958,2023-11-09,Wallet,Food,23662.83,Swiggy,Hyderabad,Success,0,0
+FTX-00104,USR-03140,2024-11-02,EMI,Salary Credit,29656.38,Swiggy,Mumbai,Success,0,0
+FTX-00105,USR-03425,2023-12-17,RTGS,Entertainment,16667.45,LIC,Delhi,Success,0,0
+FTX-00106,USR-01579,2023-05-09,EMI,Bills,19915.17,Airtel,Bengaluru,Failed,1,0
+FTX-00107,USR-04072,2024-12-29,UPI,Shopping,40631.17,PhonePe,Hyderabad,Success,0,0
+FTX-00108,USR-03702,2023-02-06,NEFT,Investment,13048.13,LIC,Mumbai,Failed,0,0
+FTX-00109,USR-00787,2023-08-02,Card,Salary Credit,23886.53,Paytm,Bengaluru,Success,0,0
+FTX-00110,USR-04760,2024-11-14,NEFT,Food,36626.97,Paytm,Hyderabad,Success,0,0
+FTX-00111,USR-03614,2023-08-19,RTGS,Education,46776.19,Paytm,Mumbai,Pending,0,0
+FTX-00112,USR-01474,2023-05-22,Wallet,Shopping,7163.86,PhonePe,Pune,Success,0,0
+FTX-00113,USR-04959,2023-04-22,EMI,Healthcare,34886.62,Airtel,Delhi,Success,1,0
+FTX-00114,USR-00055,2024-06-04,Card,Bills,13174.73,LIC,Bengaluru,Pending,0,0
+FTX-00115,USR-04789,2024-11-25,UPI,Education,16373.71,Swiggy,Chennai,Success,1,0
+FTX-00116,USR-03538,2024-01-17,EMI,Bills,22738.31,Amazon,Mumbai,Success,0,0
+FTX-00117,USR-02054,2023-11-27,RTGS,Salary Credit,42408.05,Airtel,Pune,Success,1,0
+FTX-00118,USR-02647,2024-09-08,RTGS,Education,30131.96,Swiggy,Delhi,Success,0,0
+FTX-00119,USR-00937,2023-04-04,Wallet,Education,6446.97,Airtel,Pune,Failed,0,0
+FTX-00120,USR-00837,2024-04-08,RTGS,Food,43079.15,IRCTC,Delhi,Success,0,0
+FTX-00121,USR-03330,2023-10-21,RTGS,Travel,48753.46,LIC,Mumbai,Success,0,0
+FTX-00122,USR-04832,2023-06-11,EMI,Investment,44941.56,Zepto,Delhi,Failed,0,0
+FTX-00123,USR-03154,2024-06-25,IMPS,Shopping,27034.05,Paytm,Bengaluru,Success,1,0
+FTX-00124,USR-01662,2024-11-08,NEFT,Shopping,26731.96,LIC,Hyderabad,Success,0,0
+FTX-00125,USR-03113,2023-01-27,Wallet,Entertainment,707.04,IRCTC,Hyderabad,Pending,1,0
+FTX-00126,USR-04716,2023-06-13,RTGS,Salary Credit,15980.6,Amazon,Hyderabad,Success,1,0
+FTX-00127,USR-00162,2023-08-05,EMI,Investment,27784.1,PhonePe,Mumbai,Failed,0,0
+FTX-00128,USR-03095,2024-04-14,EMI,Salary Credit,38961.89,Netflix,Chennai,Pending,0,0
+FTX-00129,USR-01581,2023-09-07,IMPS,Entertainment,5090.18,Paytm,Bengaluru,Failed,0,0
+FTX-00130,USR-03973,2024-11-22,IMPS,Entertainment,25602.28,Airtel,Chennai,Success,0,0
+FTX-00131,USR-01603,2023-11-30,NEFT,Investment,12371.31,HDFC Bank,Delhi,Pending,0,0
+FTX-00132,USR-03811,2024-09-13,Card,EMI,30890.14,Zepto,Hyderabad,Pending,0,0
+FTX-00133,USR-04071,2024-03-31,Wallet,Food,28917.19,Paytm,Chennai,Pending,0,0
+FTX-00134,USR-04598,2024-03-31,UPI,EMI,4815.46,Paytm,Mumbai,Failed,0,0
+FTX-00135,USR-01207,2023-03-27,UPI,EMI,14977.68,Airtel,Bengaluru,Pending,0,0
+FTX-00136,USR-04271,2024-11-13,RTGS,Salary Credit,13517.75,Zepto,Chennai,Success,0,0
+FTX-00137,USR-04647,2023-03-23,UPI,Travel,8465.47,Amazon,Mumbai,Pending,0,0
+FTX-00138,USR-01061,2024-07-16,NEFT,Travel,25462.94,Paytm,Delhi,Pending,1,1
+FTX-00139,USR-03393,2023-05-07,IMPS,Healthcare,10968.3,HDFC Bank,Pune,Pending,1,0
+FTX-00140,USR-00172,2023-02-12,UPI,Shopping,34752.2,Amazon,Chennai,Success,1,0
+FTX-00141,USR-01920,2023-05-21,UPI,Bills,11977.78,Swiggy,Pune,Pending,0,0
+FTX-00142,USR-01240,2024-10-14,UPI,EMI,37060.9,IRCTC,Mumbai,Pending,1,0
+FTX-00143,USR-03945,2024-03-30,UPI,Investment,41874.25,LIC,Bengaluru,Success,1,0
+FTX-00144,USR-03427,2023-04-13,RTGS,Bills,1279.36,Amazon,Hyderabad,Success,0,0
+FTX-00145,USR-02763,2024-03-28,EMI,Travel,20056.71,PhonePe,Bengaluru,Success,0,0
+FTX-00146,USR-01001,2024-10-20,Wallet,EMI,8350.03,Netflix,Bengaluru,Failed,1,0
+FTX-00147,USR-00001,2023-05-16,EMI,Investment,1179.74,PhonePe,Chennai,Success,0,0
+FTX-00148,USR-02364,2023-01-14,NEFT,EMI,48167.0,Netflix,Mumbai,Failed,0,0
+FTX-00149,USR-00751,2024-05-16,Card,Bills,48420.38,HDFC Bank,Mumbai,Success,0,0
+FTX-00150,USR-04697,2024-03-11,RTGS,Shopping,30431.87,IRCTC,Chennai,Success,0,0
+FTX-00151,USR-00772,2023-05-22,UPI,Shopping,46054.0,Airtel,Delhi,Pending,0,0
+FTX-00152,USR-02361,2024-05-15,Card,Entertainment,27135.23,Zepto,Chennai,Success,1,1
+FTX-00153,USR-02993,2023-06-04,EMI,Travel,2511.31,IRCTC,Chennai,Failed,0,0
+FTX-00154,USR-04462,2024-08-17,NEFT,Food,3398.51,Amazon,Delhi,Success,1,0
+FTX-00155,USR-01266,2024-12-18,RTGS,Entertainment,9654.53,Netflix,Chennai,Success,0,0
+FTX-00156,USR-04950,2024-10-12,NEFT,Salary Credit,5590.51,Paytm,Hyderabad,Success,0,0
+FTX-00157,USR-00572,2024-09-20,IMPS,Bills,29550.15,PhonePe,Delhi,Success,0,0
+FTX-00158,USR-02986,2024-05-08,UPI,Salary Credit,7554.36,Amazon,Mumbai,Success,0,0
+FTX-00159,USR-04605,2024-03-20,IMPS,Shopping,22175.14,Zepto,Delhi,Pending,0,0
+FTX-00160,USR-03457,2024-10-25,EMI,Salary Credit,18997.01,PhonePe,Bengaluru,Success,1,0
+FTX-00161,USR-02331,2023-04-13,IMPS,Education,28957.33,Netflix,Bengaluru,Pending,1,0
+FTX-00162,USR-02822,2024-06-26,NEFT,Food,36147.8,Paytm,Chennai,Success,0,0
+FTX-00163,USR-00037,2023-03-18,UPI,Entertainment,4930.48,Airtel,Mumbai,Success,0,0
+FTX-00164,USR-01748,2023-04-18,Card,Salary Credit,17538.44,IRCTC,Hyderabad,Pending,1,0
+FTX-00165,USR-04949,2024-03-16,EMI,Travel,14164.37,IRCTC,Bengaluru,Success,1,0
+FTX-00166,USR-00665,2024-07-25,EMI,Investment,16685.46,LIC,Chennai,Success,0,0
+FTX-00167,USR-00080,2023-05-11,Card,Bills,33151.21,PhonePe,Chennai,Success,0,0
+FTX-00168,USR-04576,2024-02-02,Card,Shopping,34737.79,Zepto,Delhi,Success,0,0
+FTX-00169,USR-01909,2023-09-19,EMI,Travel,2704.2,Airtel,Chennai,Success,0,0
+FTX-00170,USR-02745,2024-03-03,Card,Investment,2448.55,Zepto,Pune,Success,1,0
+FTX-00171,USR-03708,2024-09-17,Wallet,Salary Credit,15738.92,Swiggy,Hyderabad,Success,1,0
+FTX-00172,USR-03716,2023-11-03,Card,Investment,11364.51,IRCTC,Hyderabad,Success,0,0
+FTX-00173,USR-00180,2023-01-03,IMPS,Investment,33253.41,HDFC Bank,Bengaluru,Failed,0,0
+FTX-00174,USR-00472,2023-01-24,Wallet,Salary Credit,32903.32,Zepto,Delhi,Failed,1,0
+FTX-00175,USR-04582,2023-09-11,RTGS,Salary Credit,22547.77,Netflix,Hyderabad,Success,0,0
+FTX-00176,USR-01600,2023-07-09,UPI,Food,43214.15,Zepto,Delhi,Failed,0,0
+FTX-00177,USR-01428,2024-11-10,RTGS,Entertainment,29128.54,Airtel,Mumbai,Success,0,0
+FTX-00178,USR-04673,2024-02-01,Wallet,Education,9420.75,HDFC Bank,Pune,Pending,1,0
+FTX-00179,USR-02398,2024-09-07,UPI,Travel,35219.65,HDFC Bank,Hyderabad,Success,1,0
+FTX-00180,USR-00432,2023-01-12,UPI,Investment,35779.86,Paytm,Bengaluru,Failed,0,0
+FTX-00181,USR-02703,2024-01-29,Card,Bills,33047.5,Netflix,Pune,Failed,1,0
+FTX-00182,USR-01064,2023-11-15,Card,Bills,40220.48,HDFC Bank,Delhi,Pending,0,0
+FTX-00183,USR-02155,2023-07-03,RTGS,Shopping,25418.66,PhonePe,Pune,Failed,0,1
+FTX-00184,USR-03178,2023-02-24,EMI,Education,31657.91,Swiggy,Pune,Success,0,0
+FTX-00185,USR-04426,2024-11-10,Card,Healthcare,17111.83,Paytm,Pune,Failed,0,0
+FTX-00186,USR-04876,2023-12-10,Card,Healthcare,34757.47,Netflix,Mumbai,Success,1,0
+FTX-00187,USR-01032,2023-12-05,Wallet,Food,18391.7,Netflix,Pune,Failed,0,0
+FTX-00188,USR-01666,2023-01-14,Wallet,Education,42629.35,Paytm,Chennai,Pending,1,0
+FTX-00189,USR-02742,2024-03-06,IMPS,EMI,39742.95,Zepto,Chennai,Success,0,0
+FTX-00190,USR-00877,2024-01-14,Card,Healthcare,40638.8,IRCTC,Hyderabad,Success,0,0
+FTX-00191,USR-02166,2024-01-26,UPI,Food,35004.73,Netflix,Pune,Success,1,0
+FTX-00192,USR-00092,2023-05-29,NEFT,EMI,28145.09,Zepto,Hyderabad,Pending,0,0
+FTX-00193,USR-02941,2023-09-30,IMPS,EMI,35001.35,Swiggy,Pune,Success,0,0
+FTX-00194,USR-00705,2023-06-15,Card,Food,42455.84,Netflix,Chennai,Success,1,0
+FTX-00195,USR-02862,2023-08-09,RTGS,Food,45330.9,PhonePe,Delhi,Success,0,0
+FTX-00196,USR-02529,2023-11-26,EMI,Travel,20496.43,PhonePe,Hyderabad,Pending,0,1
+FTX-00197,USR-03207,2023-08-11,Card,Food,19494.72,PhonePe,Delhi,Success,0,1
+FTX-00198,USR-00519,2024-07-29,UPI,Travel,8508.94,Airtel,Pune,Success,1,0
+FTX-00199,USR-00290,2023-12-08,NEFT,Education,42605.1,PhonePe,Bengaluru,Success,0,0
+FTX-00200,USR-01276,2024-07-30,NEFT,Salary Credit,23255.3,Amazon,Chennai,Failed,1,0
+FTX-00201,USR-03882,2024-07-17,RTGS,Food,33737.27,Paytm,Hyderabad,Success,0,0
+FTX-00202,USR-04076,2023-06-26,RTGS,Shopping,12623.37,Netflix,Mumbai,Failed,0,0
+FTX-00203,USR-00782,2023-12-27,IMPS,EMI,1288.45,PhonePe,Hyderabad,Failed,1,0
+FTX-00204,USR-02443,2023-04-12,Card,Salary Credit,2859.97,LIC,Bengaluru,Failed,0,0
+FTX-00205,USR-00502,2023-08-24,EMI,Food,7622.47,Paytm,Chennai,Success,0,0
+FTX-00206,USR-00168,2024-03-28,EMI,Salary Credit,14706.65,Zepto,Chennai,Success,0,0
+FTX-00207,USR-00300,2024-08-10,Card,Salary Credit,10706.36,Airtel,Hyderabad,Success,0,0
+FTX-00208,USR-00613,2024-11-23,RTGS,Education,23371.3,LIC,Chennai,Success,0,0
+FTX-00209,USR-04840,2023-05-07,RTGS,Investment,37541.81,Swiggy,Delhi,Pending,1,0
+FTX-00210,USR-03993,2024-09-20,Wallet,Investment,4600.11,Amazon,Bengaluru,Success,0,0
+FTX-00211,USR-04583,2024-07-20,EMI,Salary Credit,21091.28,Swiggy,Bengaluru,Success,0,0
+FTX-00212,USR-03980,2023-08-26,IMPS,Food,7851.61,IRCTC,Delhi,Success,1,0
+FTX-00213,USR-01005,2024-05-29,RTGS,Healthcare,34550.37,Amazon,Mumbai,Success,1,0
+FTX-00214,USR-03934,2024-11-29,RTGS,Food,1384.33,Airtel,Chennai,Pending,0,0
+FTX-00215,USR-01994,2023-04-13,RTGS,Food,12464.59,Netflix,Pune,Success,0,0
+FTX-00216,USR-00464,2023-12-25,Card,Travel,39032.66,Paytm,Pune,Pending,0,0
+FTX-00217,USR-00241,2024-08-26,Card,Bills,7843.19,Zepto,Hyderabad,Failed,0,0
+FTX-00218,USR-03723,2024-11-20,UPI,Salary Credit,28868.81,Amazon,Mumbai,Success,0,0
+FTX-00219,USR-02328,2024-03-11,EMI,Education,34683.22,IRCTC,Mumbai,Failed,0,0
+FTX-00220,USR-02526,2023-09-28,IMPS,Travel,40533.52,Zepto,Pune,Success,0,0
+FTX-00221,USR-00423,2024-02-14,EMI,Salary Credit,16066.04,Paytm,Chennai,Pending,0,0
+FTX-00222,USR-03636,2024-10-02,EMI,Entertainment,10241.64,Swiggy,Chennai,Success,0,0
+FTX-00223,USR-02737,2023-05-08,IMPS,Investment,41876.9,LIC,Mumbai,Pending,0,0
+FTX-00224,USR-01193,2024-09-26,EMI,Food,8699.55,IRCTC,Bengaluru,Success,0,0
+FTX-00225,USR-02468,2024-06-26,NEFT,Bills,3119.38,PhonePe,Hyderabad,Success,0,0
+FTX-00226,USR-04345,2024-04-25,RTGS,Entertainment,41727.16,Amazon,Bengaluru,Pending,0,0
+FTX-00227,USR-03544,2024-02-02,Card,Education,40574.25,IRCTC,Mumbai,Success,0,0
+FTX-00228,USR-02197,2023-03-29,IMPS,Entertainment,48406.08,Amazon,Mumbai,Success,0,0
+FTX-00229,USR-01831,2023-08-22,Card,Entertainment,12656.15,LIC,Delhi,Pending,1,0
+FTX-00230,USR-04887,2024-07-24,EMI,Shopping,5868.77,LIC,Delhi,Success,0,0
+FTX-00231,USR-03116,2023-07-14,EMI,Education,20925.85,Netflix,Delhi,Success,0,0
+FTX-00232,USR-04999,2023-03-21,Wallet,Food,48791.48,Zepto,Chennai,Failed,0,0
+FTX-00233,USR-04410,2023-11-18,UPI,Salary Credit,2434.56,Zepto,Chennai,Pending,0,0
+FTX-00234,USR-02491,2023-03-18,NEFT,Education,32566.6,Swiggy,Chennai,Success,0,0
+FTX-00235,USR-01217,2024-02-13,EMI,Shopping,25822.69,Netflix,Mumbai,Failed,0,0
+FTX-00236,USR-02226,2023-03-11,Wallet,Bills,6877.4,LIC,Delhi,Pending,1,0
+FTX-00237,USR-04970,2023-06-23,EMI,Education,18195.84,Amazon,Delhi,Failed,1,0
+FTX-00238,USR-04431,2024-08-29,NEFT,Salary Credit,5560.17,LIC,Chennai,Success,0,0
+FTX-00239,USR-02867,2024-08-31,EMI,EMI,10484.98,Airtel,Mumbai,Pending,0,0
+FTX-00240,USR-00240,2023-06-08,IMPS,Education,15944.21,Swiggy,Pune,Failed,0,0
+FTX-00241,USR-00264,2023-01-07,IMPS,Investment,35390.67,Amazon,Chennai,Success,0,0
+FTX-00242,USR-02028,2023-09-11,RTGS,Healthcare,47573.88,IRCTC,Pune,Pending,0,0
+FTX-00243,USR-02802,2024-09-11,UPI,Education,19256.94,PhonePe,Delhi,Success,0,0
+FTX-00244,USR-02288,2024-06-29,NEFT,Healthcare,1508.62,Zepto,Hyderabad,Success,1,0
+FTX-00245,USR-00411,2024-05-09,Card,Investment,22401.23,LIC,Bengaluru,Success,1,0
+FTX-00246,USR-00110,2023-01-15,Wallet,Bills,9316.87,Netflix,Hyderabad,Pending,0,0
+FTX-00247,USR-02728,2023-02-16,EMI,Salary Credit,15890.15,LIC,Chennai,Success,0,0
+FTX-00248,USR-03261,2024-03-04,IMPS,Healthcare,46397.86,Zepto,Hyderabad,Pending,0,0
+FTX-00249,USR-02304,2024-05-16,EMI,Salary Credit,23288.81,Paytm,Hyderabad,Failed,0,0
+FTX-00250,USR-02705,2023-11-27,EMI,Shopping,33873.03,LIC,Mumbai,Success,0,0
+FTX-00251,USR-02952,2023-10-24,NEFT,Investment,25505.31,Swiggy,Pune,Success,1,0
+FTX-00252,USR-04574,2023-03-04,Wallet,Shopping,3067.67,Netflix,Hyderabad,Success,1,0
+FTX-00253,USR-01665,2023-09-02,IMPS,Investment,23923.55,IRCTC,Hyderabad,Success,0,0
+FTX-00254,USR-02408,2023-10-04,NEFT,Healthcare,31260.21,Amazon,Pune,Failed,0,0
+FTX-00255,USR-04680,2024-10-27,EMI,Investment,21262.72,Netflix,Pune,Success,0,0
+FTX-00256,USR-01661,2023-03-10,Card,Salary Credit,36196.27,Paytm,Bengaluru,Failed,0,0
+FTX-00257,USR-04849,2024-05-30,NEFT,Healthcare,6858.22,Netflix,Delhi,Success,1,0
+FTX-00258,USR-00340,2023-11-28,RTGS,Shopping,29510.68,Amazon,Chennai,Success,0,0
+FTX-00259,USR-03549,2023-03-23,Card,Education,4321.46,Airtel,Delhi,Failed,1,0
+FTX-00260,USR-02065,2023-09-29,NEFT,Education,34750.84,Paytm,Hyderabad,Success,0,0
+FTX-00261,USR-01361,2024-04-24,UPI,Salary Credit,36125.55,Paytm,Delhi,Success,0,0
+FTX-00262,USR-02561,2023-07-19,EMI,Investment,40795.16,IRCTC,Delhi,Success,1,0
+FTX-00263,USR-03673,2023-03-03,UPI,Travel,43752.77,IRCTC,Delhi,Pending,0,0
+FTX-00264,USR-00511,2023-09-21,NEFT,Healthcare,15197.17,Swiggy,Chennai,Success,1,0
+FTX-00265,USR-02462,2023-11-06,Wallet,Healthcare,11059.7,Amazon,Mumbai,Success,0,1
+FTX-00266,USR-00382,2024-03-18,IMPS,Travel,6864.46,Netflix,Hyderabad,Success,0,0
+FTX-00267,USR-01569,2024-07-11,EMI,Shopping,34150.63,PhonePe,Delhi,Success,0,0
+FTX-00268,USR-00054,2023-04-29,NEFT,Food,3978.79,Amazon,Hyderabad,Success,0,0
+FTX-00269,USR-00434,2024-06-24,Card,Education,47878.75,Netflix,Hyderabad,Success,1,0
+FTX-00270,USR-03835,2024-11-17,UPI,Salary Credit,4552.73,Paytm,Hyderabad,Pending,0,0
+FTX-00271,USR-01549,2023-08-22,NEFT,Entertainment,27679.89,Swiggy,Hyderabad,Success,0,0
+FTX-00272,USR-02087,2023-11-03,Card,EMI,34928.41,Paytm,Chennai,Failed,1,0
+FTX-00273,USR-04985,2023-08-09,Wallet,Travel,11208.65,Amazon,Hyderabad,Pending,0,0
+FTX-00274,USR-02137,2024-07-14,EMI,Salary Credit,41726.94,IRCTC,Mumbai,Success,0,0
+FTX-00275,USR-02556,2023-07-28,Wallet,Shopping,2097.05,Swiggy,Bengaluru,Success,0,0
+FTX-00276,USR-04666,2023-06-02,NEFT,Education,38447.61,IRCTC,Mumbai,Success,0,0
+FTX-00277,USR-00478,2024-01-05,UPI,Bills,44125.68,IRCTC,Bengaluru,Success,0,0
+FTX-00278,USR-03105,2024-02-04,NEFT,Travel,6841.59,Paytm,Chennai,Success,1,0
+FTX-00279,USR-00857,2024-12-12,RTGS,Bills,26695.42,PhonePe,Pune,Pending,1,0
+FTX-00280,USR-00878,2023-10-25,EMI,Salary Credit,2826.6,HDFC Bank,Chennai,Failed,0,0
+FTX-00281,USR-04036,2024-11-16,UPI,Education,14173.28,Zepto,Chennai,Success,0,0
+FTX-00282,USR-02922,2023-12-20,EMI,Entertainment,5796.89,Airtel,Delhi,Success,1,0
+FTX-00283,USR-03542,2024-02-03,EMI,Investment,17383.42,Airtel,Mumbai,Success,1,0
+FTX-00284,USR-02369,2024-01-10,IMPS,Entertainment,43149.57,PhonePe,Pune,Failed,0,0
+FTX-00285,USR-03520,2024-12-14,NEFT,Investment,6212.73,Swiggy,Mumbai,Success,0,0
+FTX-00286,USR-01200,2024-04-03,Wallet,Travel,31477.63,LIC,Pune,Success,1,0
+FTX-00287,USR-00680,2023-12-08,EMI,Salary Credit,38132.16,Amazon,Bengaluru,Success,1,0
+FTX-00288,USR-01954,2024-07-19,UPI,Travel,14440.0,PhonePe,Pune,Pending,1,1
+FTX-00289,USR-04318,2023-09-05,IMPS,Bills,21751.67,Amazon,Delhi,Success,1,0
+FTX-00290,USR-03997,2024-04-22,UPI,Entertainment,33418.65,HDFC Bank,Delhi,Success,0,0
+FTX-00291,USR-00031,2024-12-04,EMI,Entertainment,10560.35,Swiggy,Chennai,Success,1,1
+FTX-00292,USR-03065,2024-05-09,UPI,Travel,41649.1,PhonePe,Pune,Failed,1,0
+FTX-00293,USR-00951,2024-10-31,UPI,Investment,49637.23,PhonePe,Delhi,Failed,0,0
+FTX-00294,USR-02869,2024-08-28,NEFT,Food,827.78,Zepto,Hyderabad,Failed,1,0
+FTX-00295,USR-03258,2024-06-15,IMPS,Travel,10090.93,Netflix,Bengaluru,Pending,1,0
+FTX-00296,USR-03457,2023-07-16,IMPS,Entertainment,12790.68,IRCTC,Chennai,Success,1,0
+FTX-00297,USR-04213,2023-09-21,IMPS,Bills,1788.96,LIC,Chennai,Pending,0,0
+FTX-00298,USR-01332,2023-09-28,UPI,Investment,17543.39,Zepto,Pune,Success,1,0
+FTX-00299,USR-01640,2023-12-08,EMI,Entertainment,24996.7,Swiggy,Mumbai,Success,1,0
+FTX-00300,USR-02800,2023-05-31,UPI,Salary Credit,19142.88,Netflix,Delhi,Failed,0,0
+FTX-00301,USR-01167,2024-06-10,NEFT,Travel,9092.23,PhonePe,Chennai,Success,0,0
+FTX-00302,USR-00422,2023-06-24,Wallet,Bills,15284.89,HDFC Bank,Pune,Success,0,0
+FTX-00303,USR-02750,2023-11-24,Wallet,Investment,34959.97,Swiggy,Mumbai,Success,0,0
+FTX-00304,USR-04094,2024-12-02,RTGS,Investment,7263.63,PhonePe,Hyderabad,Success,0,0
+FTX-00305,USR-02205,2023-09-09,RTGS,Bills,24061.13,IRCTC,Hyderabad,Success,0,1
+FTX-00306,USR-03854,2023-12-15,Wallet,Entertainment,8365.53,Paytm,Delhi,Success,0,0
+FTX-00307,USR-00174,2023-12-11,Card,Entertainment,5710.96,Netflix,Mumbai,Success,1,0
+FTX-00308,USR-00287,2024-10-25,UPI,Bills,45891.6,Zepto,Hyderabad,Failed,1,0
+FTX-00309,USR-01620,2024-09-07,RTGS,Travel,22538.62,IRCTC,Chennai,Failed,0,0
+FTX-00310,USR-01002,2024-04-10,Card,Shopping,31846.66,LIC,Bengaluru,Success,0,0
+FTX-00311,USR-02107,2024-09-16,RTGS,Bills,14901.27,PhonePe,Hyderabad,Success,0,0
+FTX-00312,USR-02724,2023-08-04,RTGS,Entertainment,44984.94,Airtel,Bengaluru,Success,1,0
+FTX-00313,USR-03940,2024-07-12,NEFT,Bills,10467.84,PhonePe,Pune,Pending,0,0
+FTX-00314,USR-01792,2024-05-27,Card,Bills,37026.7,Swiggy,Pune,Success,1,0
+FTX-00315,USR-01219,2023-02-01,IMPS,Salary Credit,10563.2,Swiggy,Delhi,Pending,0,0
+FTX-00316,USR-02884,2024-12-16,UPI,Shopping,36193.74,PhonePe,Delhi,Pending,0,0
+FTX-00317,USR-03955,2023-09-04,Wallet,Bills,16067.93,LIC,Bengaluru,Failed,0,0
+FTX-00318,USR-02796,2023-01-22,Wallet,Education,19751.32,Swiggy,Bengaluru,Success,0,0
+FTX-00319,USR-02798,2023-08-25,IMPS,Investment,41705.45,Paytm,Mumbai,Pending,0,0
+FTX-00320,USR-00462,2023-12-11,NEFT,Travel,27452.36,HDFC Bank,Bengaluru,Success,0,0
+FTX-00321,USR-04750,2023-09-04,UPI,Education,3220.46,Netflix,Hyderabad,Failed,0,0
+FTX-00322,USR-02033,2023-08-22,Wallet,Entertainment,38892.79,HDFC Bank,Delhi,Success,0,0
+FTX-00323,USR-03215,2023-06-25,Card,Entertainment,40758.79,Swiggy,Delhi,Success,0,0
+FTX-00324,USR-01698,2024-08-17,NEFT,Investment,39972.24,Zepto,Delhi,Success,0,0
+FTX-00325,USR-03704,2024-12-01,UPI,Bills,14138.85,Airtel,Hyderabad,Failed,0,0
+FTX-00326,USR-00574,2023-08-19,IMPS,Food,27446.2,PhonePe,Delhi,Success,0,0
+FTX-00327,USR-01711,2023-06-09,EMI,Salary Credit,10526.38,Paytm,Bengaluru,Pending,1,0
+FTX-00328,USR-01580,2024-11-01,RTGS,Shopping,49853.71,Paytm,Hyderabad,Success,0,0
+FTX-00329,USR-02284,2024-03-12,UPI,Education,9575.85,Paytm,Chennai,Success,0,0
+FTX-00330,USR-00183,2024-04-29,RTGS,Education,31077.21,Amazon,Hyderabad,Success,1,0
+FTX-00331,USR-02527,2023-11-25,IMPS,Investment,11531.69,LIC,Pune,Failed,1,0
+FTX-00332,USR-04921,2023-02-25,IMPS,Bills,6496.82,PhonePe,Pune,Success,0,0
+FTX-00333,USR-00093,2023-10-27,Wallet,Healthcare,9934.87,Swiggy,Bengaluru,Failed,0,0
+FTX-00334,USR-02542,2024-12-25,IMPS,Entertainment,40858.35,Zepto,Hyderabad,Success,0,0
+FTX-00335,USR-04598,2023-08-11,EMI,Food,6439.48,PhonePe,Bengaluru,Pending,0,0
+FTX-00336,USR-00187,2024-01-06,Card,Shopping,39529.46,PhonePe,Hyderabad,Pending,0,0
+FTX-00337,USR-04922,2024-10-27,UPI,Salary Credit,49063.21,IRCTC,Pune,Pending,1,0
+FTX-00338,USR-01338,2023-07-22,Wallet,Education,3832.48,IRCTC,Chennai,Failed,0,0
+FTX-00339,USR-00794,2024-12-07,UPI,Travel,2914.77,Netflix,Delhi,Success,1,0
+FTX-00340,USR-02903,2024-08-22,EMI,Entertainment,33744.19,Swiggy,Mumbai,Success,0,0
+FTX-00341,USR-01660,2024-10-09,EMI,Travel,28489.1,Zepto,Chennai,Failed,0,0
+FTX-00342,USR-01340,2023-08-05,RTGS,Food,23865.72,LIC,Bengaluru,Success,0,0
+FTX-00343,USR-00306,2024-05-21,Wallet,EMI,11370.01,HDFC Bank,Pune,Success,1,0
+FTX-00344,USR-00812,2024-03-20,NEFT,Salary Credit,13962.99,Amazon,Bengaluru,Failed,0,0
+FTX-00345,USR-00029,2024-03-19,Wallet,Healthcare,34864.61,IRCTC,Pune,Success,1,0
+FTX-00346,USR-04124,2024-02-27,IMPS,Food,34313.06,Zepto,Mumbai,Success,0,0
+FTX-00347,USR-01114,2023-02-09,EMI,Salary Credit,24383.29,PhonePe,Hyderabad,Failed,0,0
+FTX-00348,USR-00464,2024-02-28,Card,Bills,14656.5,Paytm,Mumbai,Success,0,0
+FTX-00349,USR-01072,2023-10-10,IMPS,Shopping,25182.28,Amazon,Bengaluru,Success,0,0
+FTX-00350,USR-03060,2023-04-30,Wallet,EMI,41084.32,Airtel,Delhi,Success,0,0
+FTX-00351,USR-00463,2023-12-29,RTGS,Entertainment,38705.22,Airtel,Delhi,Success,0,0
+FTX-00352,USR-01695,2024-09-17,Wallet,Bills,49756.42,PhonePe,Chennai,Success,1,0
+FTX-00353,USR-00147,2024-06-26,Wallet,Salary Credit,47655.59,Zepto,Hyderabad,Success,0,0
+FTX-00354,USR-01821,2024-11-07,IMPS,Salary Credit,15379.1,PhonePe,Hyderabad,Success,0,0
+FTX-00355,USR-04223,2024-02-16,Wallet,Bills,49544.75,Swiggy,Delhi,Success,0,0
+FTX-00356,USR-03604,2023-09-17,Card,Healthcare,9558.07,Swiggy,Hyderabad,Success,1,0
+FTX-00357,USR-04176,2024-05-06,IMPS,Education,1203.21,PhonePe,Pune,Failed,0,0
+FTX-00358,USR-04925,2023-04-13,IMPS,EMI,45343.16,PhonePe,Hyderabad,Success,1,0
+FTX-00359,USR-00678,2024-10-09,Wallet,Entertainment,47621.39,IRCTC,Delhi,Failed,0,0
+FTX-00360,USR-00600,2024-09-28,UPI,Shopping,10068.73,Airtel,Chennai,Success,0,0
+FTX-00361,USR-03853,2024-03-14,Wallet,Education,1068.87,Zepto,Chennai,Success,0,0
+FTX-00362,USR-03481,2023-06-23,RTGS,Shopping,34210.61,Swiggy,Mumbai,Success,1,0
+FTX-00363,USR-04079,2024-11-27,NEFT,Shopping,28931.23,Swiggy,Delhi,Success,0,0
+FTX-00364,USR-01768,2024-04-08,Card,Bills,42666.34,HDFC Bank,Mumbai,Success,0,0
+FTX-00365,USR-01826,2024-06-19,UPI,Education,45932.08,IRCTC,Bengaluru,Failed,0,0
+FTX-00366,USR-01296,2024-03-22,EMI,EMI,41318.29,HDFC Bank,Hyderabad,Pending,0,0
+FTX-00367,USR-00874,2024-05-25,EMI,Food,46498.66,HDFC Bank,Delhi,Success,1,0
+FTX-00368,USR-02814,2023-01-03,Card,EMI,49258.17,Paytm,Delhi,Success,0,0
+FTX-00369,USR-04708,2023-08-04,RTGS,Investment,42558.96,Airtel,Delhi,Pending,0,0
+FTX-00370,USR-01851,2024-11-09,UPI,Salary Credit,48141.01,HDFC Bank,Chennai,Success,0,0
+FTX-00371,USR-03677,2024-08-23,Card,Shopping,34315.36,Swiggy,Mumbai,Failed,0,0
+FTX-00372,USR-04641,2023-10-04,EMI,EMI,43203.16,Amazon,Mumbai,Failed,0,0
+FTX-00373,USR-03260,2023-10-07,EMI,Salary Credit,28749.37,Swiggy,Mumbai,Pending,0,0
+FTX-00374,USR-03476,2023-10-30,NEFT,Education,5748.7,HDFC Bank,Delhi,Failed,0,0
+FTX-00375,USR-03443,2023-01-22,Wallet,EMI,7537.61,Airtel,Chennai,Success,0,0
+FTX-00376,USR-03727,2024-07-22,Card,Entertainment,8752.0,Paytm,Mumbai,Success,0,0
+FTX-00377,USR-00332,2023-08-02,UPI,EMI,31970.94,IRCTC,Mumbai,Success,0,0
+FTX-00378,USR-01958,2023-08-01,RTGS,EMI,15731.06,IRCTC,Chennai,Success,0,0
+FTX-00379,USR-04459,2023-05-07,EMI,Investment,45582.08,LIC,Bengaluru,Success,0,0
+FTX-00380,USR-01731,2024-04-04,NEFT,Education,35065.8,LIC,Mumbai,Success,0,0
+FTX-00381,USR-00029,2023-08-20,UPI,Bills,12924.73,Swiggy,Hyderabad,Pending,0,0
+FTX-00382,USR-01905,2023-07-29,UPI,Salary Credit,16624.22,Paytm,Bengaluru,Pending,1,0
+FTX-00383,USR-01442,2024-09-14,RTGS,EMI,43421.2,LIC,Mumbai,Failed,0,0
+FTX-00384,USR-03811,2023-07-13,RTGS,Education,22937.22,Netflix,Chennai,Success,0,0
+FTX-00385,USR-02593,2023-11-24,Wallet,Travel,6125.4,Netflix,Bengaluru,Success,0,0
+FTX-00386,USR-03019,2024-11-11,Wallet,Investment,3565.66,Swiggy,Pune,Failed,0,0
+FTX-00387,USR-03479,2023-02-15,Card,Shopping,34698.54,IRCTC,Chennai,Failed,1,0
+FTX-00388,USR-00214,2023-08-12,UPI,Bills,31522.25,Netflix,Hyderabad,Success,0,0
+FTX-00389,USR-01576,2024-04-03,UPI,Education,31839.69,PhonePe,Delhi,Failed,1,0
+FTX-00390,USR-04291,2024-03-22,Card,Travel,44986.61,Zepto,Bengaluru,Success,0,0
+FTX-00391,USR-03837,2023-11-26,Wallet,Investment,32353.57,HDFC Bank,Delhi,Pending,0,0
+FTX-00392,USR-01204,2024-09-09,IMPS,Salary Credit,15535.38,LIC,Pune,Success,0,0
+FTX-00393,USR-04494,2024-06-18,Wallet,Salary Credit,21553.62,IRCTC,Hyderabad,Success,0,0
+FTX-00394,USR-03407,2024-10-23,Wallet,Investment,37320.86,Netflix,Chennai,Failed,0,0
+FTX-00395,USR-02079,2023-01-15,RTGS,Bills,45905.57,Netflix,Mumbai,Pending,0,0
+FTX-00396,USR-03086,2024-09-16,NEFT,Healthcare,6294.66,Swiggy,Hyderabad,Failed,0,0
+FTX-00397,USR-01139,2024-07-06,Wallet,Investment,36636.12,PhonePe,Bengaluru,Success,0,0
+FTX-00398,USR-00824,2024-09-20,RTGS,Bills,18303.78,HDFC Bank,Bengaluru,Success,0,0
+FTX-00399,USR-00903,2023-10-19,IMPS,Salary Credit,5427.9,HDFC Bank,Chennai,Success,0,0
+FTX-00400,USR-00507,2024-01-29,NEFT,EMI,15264.24,PhonePe,Mumbai,Pending,1,0
+FTX-00401,USR-02790,2024-11-19,UPI,Bills,47063.92,HDFC Bank,Pune,Success,0,0
+FTX-00402,USR-03453,2024-01-15,Card,Entertainment,26912.44,Paytm,Delhi,Success,0,0
+FTX-00403,USR-00594,2023-01-02,EMI,Salary Credit,32429.45,Paytm,Bengaluru,Pending,0,0
+FTX-00404,USR-04704,2024-05-10,RTGS,Healthcare,36958.86,Airtel,Hyderabad,Success,0,0
+FTX-00405,USR-01834,2023-08-17,EMI,Food,9552.25,PhonePe,Delhi,Success,0,0
+FTX-00406,USR-04526,2024-01-27,EMI,Investment,5512.86,Swiggy,Hyderabad,Success,1,0
+FTX-00407,USR-00762,2024-10-13,NEFT,Food,954.7,Netflix,Pune,Success,0,0
+FTX-00408,USR-01832,2023-05-02,NEFT,Food,10376.66,Paytm,Bengaluru,Success,0,0
+FTX-00409,USR-04055,2023-08-19,Wallet,Food,22900.46,IRCTC,Mumbai,Success,1,0
+FTX-00410,USR-01376,2024-02-05,IMPS,Healthcare,40103.34,PhonePe,Bengaluru,Failed,1,0
+FTX-00411,USR-04893,2023-06-01,UPI,Investment,14643.47,Amazon,Bengaluru,Success,0,0
+FTX-00412,USR-01541,2023-08-17,EMI,Food,24216.32,Amazon,Hyderabad,Success,0,0
+FTX-00413,USR-02368,2024-01-24,RTGS,Bills,37981.9,Zepto,Pune,Success,0,0
+FTX-00414,USR-03266,2024-10-18,Wallet,Education,31561.37,Paytm,Delhi,Success,0,0
+FTX-00415,USR-04120,2023-11-02,EMI,Education,638.78,Airtel,Hyderabad,Success,1,0
+FTX-00416,USR-01716,2023-08-19,EMI,EMI,32260.03,PhonePe,Hyderabad,Success,0,0
+FTX-00417,USR-03522,2024-04-21,Card,Salary Credit,25041.77,Amazon,Chennai,Pending,0,0
+FTX-00418,USR-01445,2024-02-25,EMI,Investment,44576.27,Swiggy,Pune,Success,0,0
+FTX-00419,USR-03680,2024-09-29,RTGS,Travel,22198.75,Swiggy,Bengaluru,Success,0,0
+FTX-00420,USR-02028,2023-01-16,IMPS,Shopping,28551.55,Amazon,Delhi,Success,0,0
+FTX-00421,USR-00321,2024-03-01,UPI,Shopping,35510.35,Netflix,Bengaluru,Success,1,0
+FTX-00422,USR-01866,2024-07-13,EMI,EMI,41247.16,Amazon,Pune,Success,0,0
+FTX-00423,USR-03868,2024-03-09,RTGS,Food,12568.13,IRCTC,Bengaluru,Success,0,0
+FTX-00424,USR-03527,2024-09-09,Wallet,Shopping,10198.82,Zepto,Bengaluru,Failed,0,0
+FTX-00425,USR-00974,2024-10-17,Wallet,Travel,20868.62,Swiggy,Hyderabad,Success,0,0
+FTX-00426,USR-02185,2023-11-04,Card,Salary Credit,15401.75,LIC,Pune,Success,0,0
+FTX-00427,USR-02285,2024-09-18,UPI,Salary Credit,25724.58,HDFC Bank,Hyderabad,Failed,0,0
+FTX-00428,USR-04778,2023-05-11,Card,Healthcare,18080.34,Zepto,Bengaluru,Success,0,1
+FTX-00429,USR-00546,2023-12-17,Card,Entertainment,47963.86,Amazon,Mumbai,Pending,1,0
+FTX-00430,USR-00204,2024-07-31,UPI,Food,48487.71,Airtel,Hyderabad,Success,0,0
+FTX-00431,USR-04071,2023-03-01,UPI,EMI,15672.47,LIC,Delhi,Success,0,0
+FTX-00432,USR-04570,2024-09-20,UPI,Healthcare,4624.86,Amazon,Chennai,Failed,0,0
+FTX-00433,USR-04444,2023-08-31,UPI,EMI,26952.48,Paytm,Delhi,Success,0,0
+FTX-00434,USR-02313,2024-10-16,Card,Bills,12839.76,IRCTC,Mumbai,Success,1,0
+FTX-00435,USR-03563,2024-04-19,NEFT,Bills,389.67,Airtel,Bengaluru,Success,0,0
+FTX-00436,USR-00277,2023-11-28,NEFT,EMI,4542.58,Airtel,Hyderabad,Failed,1,0
+FTX-00437,USR-01645,2023-03-31,Wallet,Travel,11688.31,HDFC Bank,Bengaluru,Failed,1,0
+FTX-00438,USR-00632,2023-09-06,EMI,Travel,24828.73,HDFC Bank,Hyderabad,Success,0,0
+FTX-00439,USR-02040,2024-11-13,IMPS,Entertainment,45870.33,PhonePe,Delhi,Success,1,0
+FTX-00440,USR-04282,2024-07-24,Card,EMI,49116.96,LIC,Chennai,Success,0,0
+FTX-00441,USR-00038,2023-01-07,RTGS,Travel,41757.95,Paytm,Delhi,Failed,0,0
+FTX-00442,USR-04063,2024-11-20,Wallet,Travel,34403.29,Netflix,Mumbai,Success,1,0
+FTX-00443,USR-01296,2024-08-18,NEFT,Salary Credit,38134.01,IRCTC,Chennai,Success,0,0
+FTX-00444,USR-00545,2024-04-05,EMI,Food,47798.91,HDFC Bank,Bengaluru,Failed,0,0
+FTX-00445,USR-03901,2023-03-20,Wallet,Healthcare,40194.59,Airtel,Chennai,Success,0,0
+FTX-00446,USR-01353,2023-11-14,RTGS,Investment,10453.92,Paytm,Delhi,Pending,1,0
+FTX-00447,USR-01658,2024-03-06,RTGS,Entertainment,19181.58,Airtel,Bengaluru,Success,0,0
+FTX-00448,USR-04592,2023-06-25,Card,Investment,38709.74,Amazon,Mumbai,Success,1,0
+FTX-00449,USR-00645,2024-05-18,Card,Education,48620.18,Netflix,Chennai,Success,0,0
+FTX-00450,USR-01010,2023-11-16,Wallet,Salary Credit,16001.88,LIC,Pune,Success,0,0
+FTX-00451,USR-04816,2023-06-08,UPI,EMI,13627.88,Zepto,Pune,Success,0,0
+FTX-00452,USR-01928,2023-08-06,EMI,Healthcare,5952.47,Zepto,Pune,Success,0,0
+FTX-00453,USR-04229,2023-09-15,Card,Investment,4620.3,PhonePe,Hyderabad,Failed,1,0
+FTX-00454,USR-02837,2023-08-25,UPI,Shopping,44501.2,Paytm,Bengaluru,Failed,0,0
+FTX-00455,USR-03720,2023-10-06,NEFT,Investment,46310.74,Netflix,Delhi,Failed,0,0
+FTX-00456,USR-01613,2024-05-05,Wallet,Healthcare,38574.44,Zepto,Mumbai,Pending,0,0
+FTX-00457,USR-03923,2023-03-12,IMPS,EMI,48190.69,Airtel,Chennai,Success,1,0
+FTX-00458,USR-02906,2023-07-15,IMPS,Shopping,10115.27,Swiggy,Chennai,Failed,0,0
+FTX-00459,USR-00552,2024-08-16,Wallet,Investment,18944.01,PhonePe,Mumbai,Success,1,0
+FTX-00460,USR-01724,2024-04-09,EMI,Salary Credit,10699.61,HDFC Bank,Chennai,Pending,0,0
+FTX-00461,USR-02580,2023-03-05,RTGS,Salary Credit,32483.47,Paytm,Pune,Failed,0,0
+FTX-00462,USR-01806,2023-08-11,Card,Bills,45290.97,Swiggy,Bengaluru,Success,0,0
+FTX-00463,USR-03060,2024-09-25,RTGS,Bills,18121.36,LIC,Delhi,Pending,1,0
+FTX-00464,USR-03293,2024-09-02,EMI,Entertainment,17957.46,Zepto,Chennai,Success,1,0
+FTX-00465,USR-02598,2024-01-03,Wallet,Education,39155.08,Airtel,Bengaluru,Failed,0,0
+FTX-00466,USR-03311,2024-09-23,UPI,Healthcare,49765.83,Paytm,Pune,Success,0,0
+FTX-00467,USR-01560,2024-03-04,IMPS,Shopping,2880.37,Swiggy,Hyderabad,Success,0,0
+FTX-00468,USR-04057,2023-03-24,IMPS,Education,24305.51,Airtel,Hyderabad,Success,1,0
+FTX-00469,USR-04772,2023-01-10,EMI,Salary Credit,19765.95,Paytm,Mumbai,Success,0,0
+FTX-00470,USR-02684,2024-08-31,IMPS,Food,43497.11,Amazon,Mumbai,Pending,0,0
+FTX-00471,USR-03301,2024-10-24,Card,Salary Credit,32126.32,Zepto,Delhi,Success,0,0
+FTX-00472,USR-01783,2024-11-19,Card,Bills,39546.26,Airtel,Hyderabad,Success,1,0
+FTX-00473,USR-00112,2024-01-31,Card,Entertainment,21640.15,HDFC Bank,Delhi,Success,0,0
+FTX-00474,USR-02512,2024-08-12,NEFT,Investment,20811.76,IRCTC,Bengaluru,Success,0,0
+FTX-00475,USR-03380,2023-08-30,RTGS,Salary Credit,11637.07,Zepto,Delhi,Success,0,0
+FTX-00476,USR-00126,2024-10-31,IMPS,Travel,2258.29,IRCTC,Mumbai,Pending,0,0
+FTX-00477,USR-00931,2023-11-22,Wallet,Salary Credit,17228.64,Airtel,Pune,Pending,1,0
+FTX-00478,USR-02226,2024-04-21,RTGS,Healthcare,34924.86,Airtel,Pune,Failed,0,0
+FTX-00479,USR-01180,2024-10-12,Wallet,Travel,20169.54,Paytm,Pune,Success,0,0
+FTX-00480,USR-01547,2024-10-14,Card,Healthcare,16967.39,IRCTC,Bengaluru,Success,1,0
+FTX-00481,USR-02100,2023-08-26,Wallet,Healthcare,22395.57,Swiggy,Hyderabad,Pending,0,0
+FTX-00482,USR-01718,2024-03-09,EMI,Entertainment,9517.66,Amazon,Chennai,Pending,0,0
+FTX-00483,USR-01445,2023-01-16,EMI,Bills,49934.36,Amazon,Bengaluru,Success,0,1
+FTX-00484,USR-01306,2023-12-03,IMPS,Travel,47530.99,Swiggy,Chennai,Failed,1,0
+FTX-00485,USR-03136,2023-11-20,IMPS,Bills,39280.95,Swiggy,Delhi,Success,0,0
+FTX-00486,USR-02487,2024-12-06,IMPS,Investment,28503.03,Airtel,Chennai,Success,0,0
+FTX-00487,USR-03014,2023-03-26,RTGS,EMI,5113.25,Airtel,Delhi,Pending,0,0
+FTX-00488,USR-00140,2024-12-16,EMI,Healthcare,29082.63,PhonePe,Chennai,Success,0,0
+FTX-00489,USR-04379,2023-06-22,NEFT,Healthcare,48255.02,IRCTC,Hyderabad,Failed,0,0
+FTX-00490,USR-04890,2023-02-01,RTGS,Entertainment,4270.6,PhonePe,Mumbai,Success,0,0
+FTX-00491,USR-03028,2023-06-14,NEFT,Education,6405.79,LIC,Bengaluru,Failed,1,0
+FTX-00492,USR-04129,2023-08-14,RTGS,Bills,36363.66,PhonePe,Mumbai,Success,0,0
+FTX-00493,USR-03316,2023-01-23,Card,Investment,16085.48,Airtel,Bengaluru,Success,0,0
+FTX-00494,USR-01062,2023-07-01,Wallet,Entertainment,43729.22,Netflix,Delhi,Failed,0,0
+FTX-00495,USR-03212,2023-05-19,UPI,Food,35780.22,Swiggy,Bengaluru,Success,0,0
+FTX-00496,USR-03343,2023-02-28,NEFT,Investment,29482.36,IRCTC,Chennai,Pending,1,0
+FTX-00497,USR-00990,2023-01-05,Wallet,Salary Credit,27610.15,LIC,Mumbai,Pending,1,0
+FTX-00498,USR-04531,2023-05-30,UPI,EMI,14429.64,LIC,Delhi,Success,0,1
+FTX-00499,USR-02687,2024-07-13,RTGS,Bills,36357.25,Swiggy,Bengaluru,Pending,0,0
+FTX-00500,USR-04410,2023-05-06,RTGS,Shopping,7324.89,HDFC Bank,Hyderabad,Success,1,0
+FTX-00501,USR-01730,2023-10-30,RTGS,Food,41269.86,IRCTC,Bengaluru,Pending,0,0
+FTX-00502,USR-02508,2023-11-26,IMPS,Healthcare,40609.66,HDFC Bank,Delhi,Success,0,0
+FTX-00503,USR-03788,2024-10-27,NEFT,Bills,1655.18,HDFC Bank,Mumbai,Success,0,0
+FTX-00504,USR-02339,2024-06-07,Card,Investment,43964.15,Swiggy,Pune,Success,0,0
+FTX-00505,USR-01937,2023-02-12,EMI,Entertainment,41017.3,Airtel,Hyderabad,Success,1,0
+FTX-00506,USR-01664,2024-08-06,UPI,EMI,8350.85,Swiggy,Pune,Success,0,0
+FTX-00507,USR-02169,2024-02-04,NEFT,EMI,10144.19,Airtel,Chennai,Pending,0,0
+FTX-00508,USR-04870,2023-05-30,NEFT,Investment,16858.87,Amazon,Bengaluru,Success,0,0
+FTX-00509,USR-01841,2024-03-05,IMPS,Salary Credit,17170.79,Amazon,Bengaluru,Success,1,0
+FTX-00510,USR-02032,2024-08-01,UPI,Bills,36608.61,Amazon,Mumbai,Success,0,0
+FTX-00511,USR-00398,2023-05-26,RTGS,Entertainment,30922.73,IRCTC,Mumbai,Pending,0,0
+FTX-00512,USR-03272,2024-12-20,NEFT,Education,49614.25,Netflix,Bengaluru,Success,1,0
+FTX-00513,USR-03850,2024-06-07,IMPS,Entertainment,24582.5,Amazon,Bengaluru,Pending,0,0
+FTX-00514,USR-01282,2024-01-31,NEFT,Salary Credit,49565.41,Swiggy,Chennai,Success,0,0
+FTX-00515,USR-01815,2023-07-25,IMPS,Healthcare,45070.83,LIC,Mumbai,Pending,1,0
+FTX-00516,USR-01272,2024-05-30,Card,Food,25530.47,IRCTC,Bengaluru,Failed,0,0
+FTX-00517,USR-00545,2024-09-16,Card,Salary Credit,36727.46,Swiggy,Bengaluru,Success,0,0
+FTX-00518,USR-03418,2023-06-08,IMPS,Investment,20453.12,Paytm,Mumbai,Pending,0,0
+FTX-00519,USR-04652,2024-06-16,RTGS,Food,46660.84,Paytm,Mumbai,Success,0,0
+FTX-00520,USR-04259,2024-10-31,RTGS,Salary Credit,28236.28,Swiggy,Hyderabad,Pending,1,0
+FTX-00521,USR-02172,2024-06-08,Card,Investment,38603.18,LIC,Bengaluru,Success,0,1
+FTX-00522,USR-03794,2024-09-01,EMI,Bills,24447.73,Amazon,Mumbai,Failed,0,0
+FTX-00523,USR-00828,2024-05-17,NEFT,Travel,17886.22,Swiggy,Hyderabad,Failed,0,0
+FTX-00524,USR-02311,2024-01-14,Card,Investment,43965.86,HDFC Bank,Chennai,Success,0,0
+FTX-00525,USR-00361,2024-10-21,Wallet,Healthcare,10293.53,LIC,Pune,Success,0,0
+FTX-00526,USR-01051,2023-06-13,Card,Bills,27642.32,Amazon,Chennai,Success,1,0
+FTX-00527,USR-03566,2023-06-10,Wallet,Shopping,5466.2,Amazon,Mumbai,Success,1,0
+FTX-00528,USR-01794,2024-10-22,EMI,Healthcare,33073.55,Zepto,Bengaluru,Pending,0,0
+FTX-00529,USR-02314,2023-03-31,RTGS,Healthcare,1313.02,IRCTC,Chennai,Failed,0,0
+FTX-00530,USR-04506,2024-01-15,RTGS,Healthcare,3186.74,PhonePe,Pune,Success,1,0
+FTX-00531,USR-03523,2024-09-12,EMI,Travel,33491.8,Zepto,Mumbai,Pending,0,0
+FTX-00532,USR-00301,2023-01-06,EMI,Education,21455.84,LIC,Delhi,Failed,1,0
+FTX-00533,USR-02127,2023-03-27,RTGS,Food,15587.39,PhonePe,Delhi,Success,0,0
+FTX-00534,USR-03993,2023-03-04,Card,Shopping,11491.62,LIC,Delhi,Failed,0,0
+FTX-00535,USR-01725,2023-04-11,UPI,Education,48028.96,Paytm,Bengaluru,Success,0,0
+FTX-00536,USR-03824,2023-09-10,RTGS,Entertainment,25281.25,Amazon,Bengaluru,Success,1,0
+FTX-00537,USR-02925,2024-02-13,UPI,Shopping,18406.87,Zepto,Bengaluru,Pending,1,0
+FTX-00538,USR-04189,2023-11-16,Wallet,Bills,24603.41,LIC,Mumbai,Pending,0,0
+FTX-00539,USR-03636,2023-08-25,EMI,Investment,12632.09,Zepto,Hyderabad,Success,0,0
+FTX-00540,USR-01907,2024-07-28,Card,Food,30272.37,Airtel,Pune,Success,1,0
+FTX-00541,USR-00065,2024-07-07,RTGS,EMI,36807.87,HDFC Bank,Hyderabad,Success,0,0
+FTX-00542,USR-03291,2024-02-16,NEFT,Investment,21210.46,Swiggy,Bengaluru,Pending,0,0
+FTX-00543,USR-00556,2023-02-15,IMPS,Shopping,24729.8,Paytm,Chennai,Failed,0,0
+FTX-00544,USR-04747,2023-07-17,EMI,Healthcare,4015.87,HDFC Bank,Pune,Failed,0,0
+FTX-00545,USR-01428,2023-01-28,IMPS,Bills,469.58,LIC,Delhi,Pending,1,1
+FTX-00546,USR-01682,2024-04-19,Wallet,Entertainment,24010.8,Paytm,Mumbai,Failed,1,0
+FTX-00547,USR-04715,2024-12-21,EMI,Travel,20061.91,Netflix,Delhi,Failed,0,0
+FTX-00548,USR-03573,2023-05-24,UPI,Bills,46330.99,Paytm,Bengaluru,Failed,1,0
+FTX-00549,USR-02680,2024-01-31,EMI,Salary Credit,38072.84,Swiggy,Hyderabad,Pending,1,0
+FTX-00550,USR-04386,2024-01-22,Wallet,Shopping,1662.55,Swiggy,Hyderabad,Success,0,0
+FTX-00551,USR-01561,2024-12-02,RTGS,Bills,26676.05,Netflix,Hyderabad,Pending,0,0
+FTX-00552,USR-04997,2024-11-10,UPI,Education,29086.27,Netflix,Chennai,Failed,1,1
+FTX-00553,USR-03885,2024-02-15,UPI,Food,130.45,Swiggy,Delhi,Pending,0,0
+FTX-00554,USR-02634,2024-10-13,NEFT,Travel,15378.54,LIC,Mumbai,Success,1,0
+FTX-00555,USR-04757,2023-10-28,RTGS,Salary Credit,33282.56,Paytm,Mumbai,Success,0,0
+FTX-00556,USR-01688,2023-11-26,RTGS,Entertainment,26964.89,IRCTC,Chennai,Success,1,0
+FTX-00557,USR-03213,2023-07-12,IMPS,EMI,20998.64,Netflix,Delhi,Failed,0,1
+FTX-00558,USR-04860,2024-10-11,RTGS,Healthcare,31967.37,HDFC Bank,Delhi,Success,1,0
+FTX-00559,USR-04212,2024-03-26,IMPS,Investment,45057.83,PhonePe,Bengaluru,Pending,0,0
+FTX-00560,USR-00114,2024-03-13,UPI,Food,29164.67,Airtel,Hyderabad,Pending,0,0
+FTX-00561,USR-04478,2023-02-24,Card,Salary Credit,21980.48,Swiggy,Bengaluru,Failed,1,0
+FTX-00562,USR-04344,2023-11-02,RTGS,Food,31742.89,Airtel,Chennai,Pending,0,0
+FTX-00563,USR-00401,2024-05-29,IMPS,Salary Credit,35105.91,Paytm,Mumbai,Success,0,0
+FTX-00564,USR-03919,2024-10-23,Wallet,Healthcare,29703.66,PhonePe,Bengaluru,Pending,0,0
+FTX-00565,USR-00684,2024-09-13,Wallet,Shopping,12316.23,IRCTC,Bengaluru,Pending,1,0
+FTX-00566,USR-01925,2024-05-08,UPI,Salary Credit,1428.3,Paytm,Bengaluru,Pending,1,0
+FTX-00567,USR-03247,2024-07-19,RTGS,Salary Credit,31031.77,IRCTC,Chennai,Failed,1,0
+FTX-00568,USR-02969,2023-01-03,Wallet,Food,11003.67,Swiggy,Chennai,Success,0,0
+FTX-00569,USR-03168,2023-04-11,EMI,Education,5506.18,Amazon,Delhi,Success,0,0
+FTX-00570,USR-00483,2024-06-27,Wallet,Shopping,48332.21,IRCTC,Delhi,Success,0,0
+FTX-00571,USR-04850,2023-11-18,UPI,Shopping,4541.93,HDFC Bank,Pune,Success,0,0
+FTX-00572,USR-00643,2024-12-11,IMPS,Bills,28529.2,Amazon,Delhi,Failed,0,0
+FTX-00573,USR-01826,2023-09-30,NEFT,Education,47257.28,Amazon,Hyderabad,Pending,1,0
+FTX-00574,USR-01172,2023-11-30,IMPS,Salary Credit,46616.62,Airtel,Hyderabad,Success,1,0
+FTX-00575,USR-02177,2024-08-25,IMPS,Investment,30396.06,IRCTC,Pune,Failed,1,0
+FTX-00576,USR-01378,2024-07-27,UPI,Bills,40195.47,HDFC Bank,Mumbai,Pending,0,0
+FTX-00577,USR-01643,2023-07-09,RTGS,Investment,26300.05,Netflix,Bengaluru,Pending,0,1
+FTX-00578,USR-01824,2023-07-09,Card,Shopping,6040.43,HDFC Bank,Bengaluru,Pending,0,0
+FTX-00579,USR-02453,2023-10-31,UPI,Food,35816.19,IRCTC,Delhi,Failed,0,0
+FTX-00580,USR-02251,2024-07-06,Card,Travel,30873.52,Airtel,Delhi,Success,0,0
+FTX-00581,USR-04024,2024-03-02,UPI,Travel,49644.28,Paytm,Delhi,Success,1,0
+FTX-00582,USR-03415,2023-07-04,EMI,Bills,22758.83,IRCTC,Mumbai,Success,1,0
+FTX-00583,USR-01308,2024-01-07,EMI,Entertainment,8356.38,HDFC Bank,Chennai,Failed,0,1
+FTX-00584,USR-00104,2024-04-14,NEFT,Travel,36617.01,Amazon,Chennai,Success,0,0
+FTX-00585,USR-00270,2024-01-09,RTGS,Bills,8366.61,Paytm,Bengaluru,Pending,0,0
+FTX-00586,USR-03578,2023-10-21,IMPS,EMI,37694.61,HDFC Bank,Bengaluru,Success,0,0
+FTX-00587,USR-03118,2023-06-13,EMI,Food,17441.52,Swiggy,Delhi,Pending,0,0
+FTX-00588,USR-00498,2024-02-22,RTGS,Investment,3341.96,PhonePe,Chennai,Success,1,0
+FTX-00589,USR-02926,2024-04-18,RTGS,Travel,41795.39,LIC,Pune,Pending,1,0
+FTX-00590,USR-00814,2024-07-10,Card,Investment,8953.58,Netflix,Bengaluru,Success,1,0
+FTX-00591,USR-05000,2024-09-12,IMPS,Food,44470.8,LIC,Chennai,Pending,0,0
+FTX-00592,USR-04260,2024-09-11,EMI,Education,10017.69,IRCTC,Mumbai,Success,0,0
+FTX-00593,USR-02516,2024-05-10,Wallet,Healthcare,5016.35,HDFC Bank,Hyderabad,Success,1,0
+FTX-00594,USR-03185,2023-09-13,Card,Travel,35851.65,Swiggy,Bengaluru,Failed,1,0
+FTX-00595,USR-01840,2024-03-16,EMI,Salary Credit,8912.4,Zepto,Pune,Failed,1,0
+FTX-00596,USR-04196,2023-01-24,UPI,Shopping,21084.3,Amazon,Mumbai,Success,0,0
+FTX-00597,USR-02374,2024-12-30,RTGS,Shopping,33438.21,Airtel,Mumbai,Success,1,0
+FTX-00598,USR-04703,2023-03-21,Card,Shopping,28715.65,Swiggy,Mumbai,Pending,1,0
+FTX-00599,USR-03049,2023-09-28,IMPS,Salary Credit,23388.38,PhonePe,Bengaluru,Pending,1,0
+FTX-00600,USR-00838,2023-01-25,Wallet,Bills,49531.4,Paytm,Pune,Failed,0,0
+FTX-00601,USR-00153,2023-09-16,Card,Entertainment,8949.56,LIC,Bengaluru,Failed,0,0
+FTX-00602,USR-03906,2024-01-21,UPI,Education,28506.29,Zepto,Chennai,Success,0,0
+FTX-00603,USR-00243,2023-07-04,Wallet,Education,30953.54,Netflix,Pune,Success,0,0
+FTX-00604,USR-03859,2023-04-01,EMI,Education,14121.08,Airtel,Delhi,Success,0,0
+FTX-00605,USR-04968,2024-10-14,Card,Investment,48208.21,Netflix,Chennai,Pending,1,0
+FTX-00606,USR-04424,2024-01-30,NEFT,Shopping,21177.28,Paytm,Delhi,Success,0,0
+FTX-00607,USR-03261,2023-05-23,RTGS,Bills,29387.34,Amazon,Pune,Success,1,0
+FTX-00608,USR-00537,2023-07-26,Wallet,Investment,37073.15,Airtel,Hyderabad,Success,0,0
+FTX-00609,USR-03559,2024-11-10,NEFT,Education,33178.43,Zepto,Mumbai,Success,1,0
+FTX-00610,USR-03271,2023-10-30,Wallet,Entertainment,17310.49,Paytm,Pune,Success,0,0
+FTX-00611,USR-02718,2024-08-13,Card,Investment,11032.08,LIC,Bengaluru,Pending,0,1
+FTX-00612,USR-01905,2024-06-14,UPI,Travel,10416.57,HDFC Bank,Pune,Failed,1,0
+FTX-00613,USR-04567,2023-02-07,IMPS,EMI,28506.09,IRCTC,Chennai,Success,1,0
+FTX-00614,USR-02448,2024-04-30,IMPS,Investment,32200.9,Airtel,Hyderabad,Success,1,0
+FTX-00615,USR-02688,2024-03-20,Card,Entertainment,32911.55,LIC,Hyderabad,Failed,0,0
+FTX-00616,USR-01564,2023-10-09,RTGS,Bills,38061.33,IRCTC,Mumbai,Success,1,0
+FTX-00617,USR-04400,2024-03-03,UPI,EMI,312.46,PhonePe,Chennai,Success,1,0
+FTX-00618,USR-01388,2024-06-08,UPI,Investment,821.4,Zepto,Mumbai,Pending,0,0
+FTX-00619,USR-00531,2024-06-06,IMPS,Investment,6734.13,HDFC Bank,Mumbai,Success,0,0
+FTX-00620,USR-02388,2023-02-17,IMPS,Travel,5598.43,Paytm,Pune,Pending,0,0
+FTX-00621,USR-02613,2023-01-09,IMPS,Education,46924.04,Paytm,Bengaluru,Failed,1,0
+FTX-00622,USR-01049,2024-01-15,NEFT,Entertainment,37677.76,IRCTC,Hyderabad,Failed,1,0
+FTX-00623,USR-00710,2024-02-06,Wallet,Healthcare,3345.09,IRCTC,Bengaluru,Success,1,0
+FTX-00624,USR-02363,2023-06-28,UPI,EMI,1449.18,Zepto,Bengaluru,Failed,0,0
+FTX-00625,USR-01357,2024-05-10,UPI,Entertainment,42070.63,Amazon,Bengaluru,Failed,0,0
+FTX-00626,USR-03969,2024-12-10,EMI,Travel,18083.46,Swiggy,Delhi,Success,0,1
+FTX-00627,USR-03515,2023-12-16,RTGS,Salary Credit,41738.17,Paytm,Bengaluru,Success,1,0
+FTX-00628,USR-03824,2023-10-10,RTGS,Healthcare,9322.4,Netflix,Hyderabad,Success,0,0
+FTX-00629,USR-01643,2023-09-14,IMPS,Travel,28880.77,PhonePe,Chennai,Success,0,0
+FTX-00630,USR-02172,2023-03-13,RTGS,EMI,23719.34,HDFC Bank,Pune,Failed,0,0
+FTX-00631,USR-00837,2024-12-21,NEFT,Travel,48980.59,Zepto,Bengaluru,Failed,0,0
+FTX-00632,USR-02751,2024-08-28,EMI,Shopping,26987.87,Amazon,Hyderabad,Success,0,0
+FTX-00633,USR-01223,2023-01-19,Wallet,Bills,21807.9,Zepto,Pune,Success,0,0
+FTX-00634,USR-03005,2024-09-27,UPI,Salary Credit,43044.1,Paytm,Bengaluru,Success,0,0
+FTX-00635,USR-01653,2024-09-09,IMPS,Food,17592.86,Zepto,Hyderabad,Success,0,0
+FTX-00636,USR-01693,2023-12-24,NEFT,Entertainment,42362.77,PhonePe,Chennai,Success,0,0
+FTX-00637,USR-04717,2023-07-21,IMPS,Salary Credit,49249.76,HDFC Bank,Bengaluru,Success,1,0
+FTX-00638,USR-01349,2024-07-02,Card,Education,4529.46,Paytm,Chennai,Pending,0,0
+FTX-00639,USR-01027,2023-03-10,Wallet,Food,45793.77,Amazon,Mumbai,Success,0,0
+FTX-00640,USR-04496,2023-03-18,IMPS,Entertainment,2743.96,IRCTC,Chennai,Success,0,0
+FTX-00641,USR-01443,2024-10-22,Wallet,Bills,26826.99,Airtel,Mumbai,Success,0,0
+FTX-00642,USR-00719,2023-12-18,UPI,EMI,13309.64,Paytm,Mumbai,Pending,1,0
+FTX-00643,USR-03573,2023-08-17,Wallet,EMI,24431.44,Netflix,Mumbai,Pending,1,0
+FTX-00644,USR-03161,2023-01-06,IMPS,Bills,15463.35,Zepto,Chennai,Success,0,0
+FTX-00645,USR-04122,2023-10-26,Card,Travel,46222.42,HDFC Bank,Hyderabad,Success,0,0
+FTX-00646,USR-00101,2024-04-27,UPI,Travel,16542.36,LIC,Hyderabad,Success,0,0
+FTX-00647,USR-04853,2023-05-08,UPI,Education,41429.84,IRCTC,Bengaluru,Success,0,0
+FTX-00648,USR-02075,2023-01-09,Wallet,Food,33406.23,IRCTC,Chennai,Failed,1,0
+FTX-00649,USR-00644,2024-09-30,RTGS,Healthcare,20745.42,Amazon,Bengaluru,Success,0,0
+FTX-00650,USR-03282,2023-05-13,IMPS,Healthcare,37425.03,PhonePe,Delhi,Success,1,0
+FTX-00651,USR-02489,2023-03-11,Wallet,Food,13409.1,Paytm,Pune,Success,0,0
+FTX-00652,USR-02761,2023-11-22,NEFT,Shopping,25613.4,Zepto,Mumbai,Success,0,0
+FTX-00653,USR-02859,2023-07-10,NEFT,Healthcare,5979.85,Netflix,Bengaluru,Success,0,0
+FTX-00654,USR-03994,2023-10-10,EMI,EMI,49898.07,LIC,Bengaluru,Pending,1,0
+FTX-00655,USR-04527,2024-06-20,Card,Investment,43926.45,Amazon,Mumbai,Success,0,1
+FTX-00656,USR-04644,2023-09-06,Card,Entertainment,2621.94,Airtel,Pune,Pending,0,0
+FTX-00657,USR-00035,2024-02-05,RTGS,EMI,48934.48,Paytm,Chennai,Failed,1,0
+FTX-00658,USR-00786,2024-12-06,EMI,Salary Credit,3800.5,Paytm,Pune,Success,1,0
+FTX-00659,USR-03648,2023-08-23,NEFT,Travel,10492.23,LIC,Pune,Success,0,0
+FTX-00660,USR-04035,2023-12-02,RTGS,Healthcare,23699.79,PhonePe,Delhi,Success,1,0
+FTX-00661,USR-01871,2023-01-10,Wallet,Bills,27527.77,PhonePe,Pune,Success,0,0
+FTX-00662,USR-01805,2023-10-14,Card,Entertainment,27088.68,LIC,Hyderabad,Success,0,0
+FTX-00663,USR-04130,2023-12-17,NEFT,Food,7591.38,Paytm,Chennai,Success,0,0
+FTX-00664,USR-02027,2024-09-06,IMPS,Travel,3411.75,Swiggy,Hyderabad,Pending,1,0
+FTX-00665,USR-04798,2024-05-24,RTGS,Investment,46319.07,HDFC Bank,Pune,Success,0,0
+FTX-00666,USR-00661,2023-04-29,EMI,Entertainment,37821.45,Swiggy,Delhi,Failed,0,0
+FTX-00667,USR-00527,2023-03-16,Wallet,Salary Credit,10207.25,Zepto,Hyderabad,Pending,1,0
+FTX-00668,USR-02942,2024-01-28,RTGS,Food,10846.32,Zepto,Bengaluru,Success,1,0
+FTX-00669,USR-02388,2024-02-04,NEFT,Bills,21024.49,Paytm,Chennai,Pending,1,0
+FTX-00670,USR-00204,2023-07-06,Wallet,Healthcare,16348.6,Airtel,Chennai,Success,0,0
+FTX-00671,USR-01571,2023-02-22,EMI,Healthcare,6185.35,Amazon,Bengaluru,Success,1,0
+FTX-00672,USR-00239,2024-12-05,Card,Salary Credit,10404.58,Airtel,Delhi,Success,0,0
+FTX-00673,USR-02944,2023-07-28,UPI,Shopping,31676.04,Zepto,Delhi,Success,0,0
+FTX-00674,USR-03276,2023-02-16,EMI,Healthcare,19405.71,LIC,Mumbai,Pending,0,0
+FTX-00675,USR-02629,2024-01-13,NEFT,Shopping,30358.19,IRCTC,Pune,Failed,0,0
+FTX-00676,USR-02181,2023-09-08,IMPS,Healthcare,22736.83,Swiggy,Hyderabad,Success,0,0
+FTX-00677,USR-04441,2024-08-08,RTGS,Salary Credit,37288.28,HDFC Bank,Bengaluru,Pending,1,0
+FTX-00678,USR-02512,2023-11-23,RTGS,Education,31896.12,Amazon,Pune,Success,0,0
+FTX-00679,USR-03904,2024-06-14,UPI,Bills,48491.58,Zepto,Bengaluru,Success,0,0
+FTX-00680,USR-00267,2024-03-07,Wallet,Food,5750.1,Swiggy,Delhi,Success,1,0
+FTX-00681,USR-01438,2024-11-21,IMPS,Shopping,8197.93,LIC,Chennai,Success,0,0
+FTX-00682,USR-02633,2023-11-10,Card,Bills,40212.43,LIC,Pune,Pending,0,0
+FTX-00683,USR-02759,2023-07-02,Wallet,Food,47687.55,LIC,Mumbai,Success,1,0
+FTX-00684,USR-04811,2024-05-15,NEFT,Travel,43623.05,LIC,Pune,Failed,0,0
+FTX-00685,USR-04640,2024-01-24,IMPS,EMI,22873.7,IRCTC,Pune,Success,1,0
+FTX-00686,USR-01977,2023-11-13,NEFT,Healthcare,7463.61,Swiggy,Delhi,Success,1,0
+FTX-00687,USR-02295,2024-03-23,IMPS,Entertainment,24311.3,LIC,Mumbai,Failed,0,0
+FTX-00688,USR-01093,2023-03-27,IMPS,Travel,11491.29,Swiggy,Hyderabad,Success,0,1
+FTX-00689,USR-01134,2024-09-19,EMI,Education,26185.42,Zepto,Pune,Success,0,0
+FTX-00690,USR-02725,2023-07-06,Card,Education,23914.45,Netflix,Mumbai,Success,1,0
+FTX-00691,USR-02470,2023-06-12,NEFT,Food,9214.27,PhonePe,Bengaluru,Failed,0,0
+FTX-00692,USR-01940,2023-08-30,EMI,Food,48768.26,Swiggy,Pune,Pending,0,0
+FTX-00693,USR-03780,2023-01-22,UPI,Healthcare,15624.26,Airtel,Chennai,Success,0,0
+FTX-00694,USR-03233,2023-02-19,Card,Healthcare,48585.62,Netflix,Mumbai,Success,0,0
+FTX-00695,USR-02069,2023-01-05,Wallet,Shopping,3206.45,LIC,Bengaluru,Success,1,0
+FTX-00696,USR-03350,2024-05-12,EMI,Shopping,27855.51,Amazon,Mumbai,Success,1,0
+FTX-00697,USR-02282,2024-12-16,EMI,Shopping,20580.59,Amazon,Chennai,Pending,0,0
+FTX-00698,USR-04187,2024-12-14,RTGS,Travel,46513.82,HDFC Bank,Bengaluru,Success,0,0
+FTX-00699,USR-03690,2024-03-25,Card,Travel,25115.04,Zepto,Bengaluru,Pending,1,0
+FTX-00700,USR-02787,2023-03-06,RTGS,Healthcare,37658.9,IRCTC,Chennai,Success,1,0
+FTX-00701,USR-02964,2024-12-14,IMPS,Salary Credit,38989.98,Airtel,Chennai,Failed,0,0
+FTX-00702,USR-00287,2023-06-03,UPI,Education,38638.19,HDFC Bank,Bengaluru,Failed,0,0
+FTX-00703,USR-00193,2023-05-22,Card,Food,9946.26,Amazon,Hyderabad,Success,1,0
+FTX-00704,USR-01931,2024-03-27,Wallet,Travel,3831.35,Airtel,Mumbai,Failed,1,0
+FTX-00705,USR-00011,2023-10-31,RTGS,Healthcare,43660.63,LIC,Hyderabad,Failed,1,0
+FTX-00706,USR-00932,2023-12-08,IMPS,Healthcare,39122.25,Zepto,Chennai,Success,1,0
+FTX-00707,USR-04664,2023-04-04,EMI,Investment,23466.61,IRCTC,Chennai,Failed,1,0
+FTX-00708,USR-00847,2023-01-04,NEFT,Healthcare,44654.0,Amazon,Pune,Success,0,0
+FTX-00709,USR-02525,2024-05-04,Card,Bills,25633.29,LIC,Mumbai,Success,0,0
+FTX-00710,USR-01514,2024-01-08,IMPS,Entertainment,30072.83,HDFC Bank,Hyderabad,Success,0,0
+FTX-00711,USR-03132,2024-05-22,EMI,Food,13020.68,Swiggy,Hyderabad,Success,0,0
+FTX-00712,USR-03675,2023-02-26,IMPS,Entertainment,15820.92,PhonePe,Delhi,Success,1,0
+FTX-00713,USR-04420,2024-11-04,IMPS,Travel,30160.37,PhonePe,Delhi,Success,1,0
+FTX-00714,USR-01059,2024-06-27,NEFT,Education,21527.24,PhonePe,Chennai,Failed,0,0
+FTX-00715,USR-00486,2024-07-03,RTGS,Bills,7984.46,Amazon,Delhi,Success,1,0
+FTX-00716,USR-01514,2024-08-06,UPI,Bills,22591.84,LIC,Mumbai,Success,0,0
+FTX-00717,USR-02098,2023-05-25,UPI,Investment,6732.74,IRCTC,Delhi,Success,0,0
+FTX-00718,USR-00099,2024-04-03,NEFT,Salary Credit,44767.06,Airtel,Hyderabad,Success,0,0
+FTX-00719,USR-03851,2024-02-07,RTGS,Travel,31674.68,HDFC Bank,Chennai,Success,0,0
+FTX-00720,USR-01343,2023-10-29,IMPS,Entertainment,44180.19,Amazon,Pune,Failed,0,0
+FTX-00721,USR-04370,2023-10-13,IMPS,Travel,15648.31,Netflix,Hyderabad,Pending,0,0
+FTX-00722,USR-02766,2024-05-15,Wallet,Food,42665.52,HDFC Bank,Pune,Success,1,0
+FTX-00723,USR-03678,2023-01-06,Wallet,Bills,7947.0,HDFC Bank,Chennai,Success,0,0
+FTX-00724,USR-02140,2023-10-13,NEFT,Food,44993.62,Netflix,Delhi,Success,1,1
+FTX-00725,USR-04709,2023-06-24,EMI,Travel,47518.45,Zepto,Mumbai,Failed,1,0
+FTX-00726,USR-02555,2023-02-08,Card,Shopping,34746.82,Netflix,Delhi,Success,1,0
+FTX-00727,USR-04504,2023-06-03,UPI,Education,3507.8,LIC,Hyderabad,Pending,0,0
+FTX-00728,USR-02291,2024-02-19,EMI,Investment,43237.46,Netflix,Chennai,Success,0,0
+FTX-00729,USR-00212,2024-05-21,UPI,Investment,8947.34,Amazon,Bengaluru,Pending,1,0
+FTX-00730,USR-02017,2023-04-14,Card,Food,43733.49,Netflix,Mumbai,Success,1,0
+FTX-00731,USR-01626,2024-06-25,IMPS,Education,11472.17,Paytm,Bengaluru,Success,0,0
+FTX-00732,USR-00625,2023-07-11,IMPS,Entertainment,19485.86,Netflix,Chennai,Success,1,0
+FTX-00733,USR-01906,2024-01-30,IMPS,Bills,23330.45,LIC,Hyderabad,Success,1,0
+FTX-00734,USR-02068,2023-01-29,IMPS,Healthcare,3695.68,Amazon,Chennai,Success,0,0
+FTX-00735,USR-03725,2023-10-28,RTGS,Healthcare,10160.79,Zepto,Pune,Success,0,0
+FTX-00736,USR-00126,2023-05-06,RTGS,Salary Credit,13335.39,Airtel,Pune,Failed,0,0
+FTX-00737,USR-02839,2024-04-05,EMI,Healthcare,2582.46,Airtel,Chennai,Pending,1,0
+FTX-00738,USR-02589,2024-05-02,RTGS,Entertainment,13902.48,Airtel,Bengaluru,Failed,0,0
+FTX-00739,USR-04264,2024-08-19,RTGS,Investment,45847.81,Swiggy,Delhi,Failed,1,0
+FTX-00740,USR-01984,2024-09-04,Wallet,EMI,1697.33,Amazon,Delhi,Success,1,0
+FTX-00741,USR-00409,2024-01-31,Card,Travel,27998.63,PhonePe,Mumbai,Pending,0,0
+FTX-00742,USR-00951,2023-01-07,IMPS,Shopping,49323.34,IRCTC,Pune,Success,1,0
+FTX-00743,USR-04808,2024-03-23,RTGS,Entertainment,41285.56,Zepto,Bengaluru,Success,0,0
+FTX-00744,USR-00097,2024-09-06,Card,Shopping,5087.9,PhonePe,Mumbai,Success,0,0
+FTX-00745,USR-00471,2024-03-15,EMI,Education,23305.38,IRCTC,Hyderabad,Success,0,0
+FTX-00746,USR-03573,2024-10-10,RTGS,Bills,7722.26,Amazon,Hyderabad,Success,0,0
+FTX-00747,USR-03191,2023-01-29,EMI,Food,41189.59,HDFC Bank,Bengaluru,Pending,0,0
+FTX-00748,USR-04997,2023-08-11,Card,EMI,3845.65,HDFC Bank,Hyderabad,Pending,0,0
+FTX-00749,USR-00351,2024-05-01,EMI,EMI,6790.89,Amazon,Pune,Success,1,0
+FTX-00750,USR-02193,2023-09-10,Card,Education,408.48,Swiggy,Pune,Success,0,0
+FTX-00751,USR-00923,2023-10-28,IMPS,Education,9251.73,Netflix,Bengaluru,Success,0,0
+FTX-00752,USR-03393,2023-04-02,NEFT,Education,2614.33,PhonePe,Delhi,Success,0,0
+FTX-00753,USR-02595,2023-03-01,UPI,Entertainment,8445.17,Swiggy,Pune,Success,1,0
+FTX-00754,USR-01919,2024-05-21,Card,Healthcare,22582.29,Amazon,Chennai,Success,0,0
+FTX-00755,USR-00828,2024-09-22,NEFT,EMI,4384.37,Zepto,Chennai,Failed,1,0
+FTX-00756,USR-03730,2023-09-19,UPI,Salary Credit,14805.96,Amazon,Pune,Success,0,0
+FTX-00757,USR-03345,2024-12-02,UPI,Shopping,8239.97,Airtel,Hyderabad,Success,1,0
+FTX-00758,USR-01507,2024-11-03,UPI,EMI,1043.87,PhonePe,Mumbai,Success,1,0
+FTX-00759,USR-00799,2024-07-27,Card,Healthcare,20312.94,IRCTC,Delhi,Pending,0,0
+FTX-00760,USR-04388,2023-10-14,Card,Bills,27650.3,HDFC Bank,Pune,Success,1,0
+FTX-00761,USR-03445,2023-09-13,RTGS,Education,22733.79,IRCTC,Chennai,Pending,1,0
+FTX-00762,USR-04393,2023-05-29,EMI,Travel,27155.98,Zepto,Delhi,Pending,0,0
+FTX-00763,USR-04890,2024-09-28,Wallet,Entertainment,22982.96,IRCTC,Mumbai,Pending,0,0
+FTX-00764,USR-00634,2024-05-24,NEFT,Bills,41150.15,Netflix,Mumbai,Success,0,0
+FTX-00765,USR-00548,2023-08-19,UPI,Bills,40704.31,Netflix,Hyderabad,Pending,1,0
+FTX-00766,USR-04811,2023-08-27,Wallet,Food,1180.45,Swiggy,Bengaluru,Success,0,0
+FTX-00767,USR-00313,2023-01-07,EMI,Shopping,38235.07,Zepto,Bengaluru,Failed,0,0
+FTX-00768,USR-03685,2023-12-29,NEFT,Salary Credit,2931.22,Airtel,Hyderabad,Success,0,0
+FTX-00769,USR-01555,2023-11-29,RTGS,Bills,41259.88,Zepto,Chennai,Success,0,0
+FTX-00770,USR-01876,2024-02-04,Card,Entertainment,11845.96,Zepto,Bengaluru,Success,0,0
+FTX-00771,USR-00932,2023-05-30,Card,Entertainment,17459.29,IRCTC,Hyderabad,Success,0,0
+FTX-00772,USR-02475,2024-01-04,EMI,Salary Credit,21642.36,Swiggy,Chennai,Success,0,0
+FTX-00773,USR-03579,2024-04-21,Wallet,Bills,30261.44,Swiggy,Mumbai,Pending,1,0
+FTX-00774,USR-02027,2023-08-20,NEFT,Shopping,36757.9,PhonePe,Delhi,Success,0,0
+FTX-00775,USR-02870,2023-09-11,RTGS,EMI,26934.31,PhonePe,Mumbai,Failed,1,0
+FTX-00776,USR-04711,2023-01-26,Wallet,Bills,44321.4,Swiggy,Delhi,Success,0,0
+FTX-00777,USR-02010,2023-07-30,IMPS,Salary Credit,24033.15,LIC,Delhi,Failed,1,0
+FTX-00778,USR-04620,2023-08-21,NEFT,Food,20344.76,LIC,Delhi,Success,0,0
+FTX-00779,USR-03788,2024-11-03,Card,Bills,38335.41,Zepto,Mumbai,Failed,0,0
+FTX-00780,USR-02797,2024-08-26,NEFT,Bills,10320.37,LIC,Bengaluru,Success,0,0
+FTX-00781,USR-01074,2024-09-05,UPI,Investment,39428.24,LIC,Mumbai,Success,0,0
+FTX-00782,USR-03346,2024-09-03,Card,Food,10537.63,Swiggy,Hyderabad,Pending,1,0
+FTX-00783,USR-00026,2023-01-02,EMI,Salary Credit,6687.6,Paytm,Mumbai,Success,1,0
+FTX-00784,USR-04216,2024-06-11,Wallet,Travel,35491.86,Airtel,Chennai,Success,1,0
+FTX-00785,USR-04932,2023-04-14,Card,Healthcare,35256.44,Netflix,Delhi,Pending,1,0
+FTX-00786,USR-02348,2023-09-03,RTGS,Investment,17810.6,IRCTC,Pune,Pending,0,0
+FTX-00787,USR-01955,2023-08-18,EMI,Shopping,9459.72,Zepto,Bengaluru,Failed,0,0
+FTX-00788,USR-04613,2023-09-14,EMI,Travel,6975.8,IRCTC,Pune,Success,0,0
+FTX-00789,USR-03466,2024-02-12,NEFT,Entertainment,22053.0,Paytm,Pune,Success,0,0
+FTX-00790,USR-03349,2023-11-25,NEFT,Shopping,19818.06,LIC,Mumbai,Success,1,0
+FTX-00791,USR-03289,2024-12-04,RTGS,Healthcare,12282.66,Zepto,Pune,Success,0,0
+FTX-00792,USR-03381,2023-08-22,RTGS,Food,20083.36,Zepto,Mumbai,Failed,1,0
+FTX-00793,USR-01490,2023-09-09,RTGS,Salary Credit,7553.78,Paytm,Delhi,Pending,1,0
+FTX-00794,USR-03158,2023-10-30,EMI,Healthcare,48857.23,IRCTC,Hyderabad,Success,0,0
+FTX-00795,USR-01500,2024-01-20,Wallet,Bills,13805.8,HDFC Bank,Bengaluru,Success,0,0
+FTX-00796,USR-04246,2023-01-22,NEFT,Education,32974.95,Zepto,Hyderabad,Failed,1,0
+FTX-00797,USR-02684,2024-09-23,Wallet,Salary Credit,6449.86,Paytm,Hyderabad,Success,0,0
+FTX-00798,USR-01829,2024-07-18,Card,Salary Credit,22375.59,Netflix,Delhi,Success,1,0
+FTX-00799,USR-02095,2024-08-24,NEFT,Bills,33073.65,LIC,Delhi,Success,0,0
+FTX-00800,USR-00141,2024-01-14,Wallet,Salary Credit,18795.88,HDFC Bank,Chennai,Pending,0,0

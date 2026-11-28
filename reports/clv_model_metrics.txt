@@ -1,0 +1,8 @@
+CLV MODEL EVALUATION
+====================
+Eligible customers: 41591
+Historical cutoff: 2025-11-28
+Future period end: 2026-11-28
+Random Forest MAE: 1152.39
+Baseline MAE: 1220.73
+R2 Score: 0.1755
